@@ -76,6 +76,7 @@ a{color:inherit;text-decoration:none}a:hover b{text-decoration:underline}b{font-
 <script>
 // Réglages : change la ville ici
 const VILLE={nom:'Rennes',lat:48.11,lon:-1.68};
+const SOMMEIL={debut:'22:30',fin:'07:30'}; // l'écran devient noir entre ces deux heures
 </script>
 <script>
 // Données : tâches gardées sur l'iPad, météo Open-Meteo, carte DeepState (copie GitHub), actus dans les fichiers .json
@@ -229,5 +230,21 @@ use('db').then(d=>{
   d.collection('items').onSnapshot(s=>{if(s.metadata.fromCache&&s.empty)return;clearTimeout(late);db=d;$('sv').disabled=false;items=s.docs.map(x=>({...x.data(),id:x.id}));todo();cal()},()=>{clearTimeout(late);$('sv').disabled=true;bad('Connexion perdue. Recharge la page.')});
   d.collection('feeds').onSnapshot(s=>{if(s.metadata.fromCache&&s.empty)return;for(const x of s.docs){const v=x.data();if(x.id==='meteo')wx=v;if(x.id==='ukraine')uk=v;if(x.id==='carte'&&v.at!==carte?.at){carte=v;drawMap();frame()}if(x.id==='d3s')d3=v}weather();news();if(!uk)$('un').textContent='Pas encore de données.';if(!d3)$('dn').textContent='Pas encore de données.'},()=>bad('Connexion perdue. Recharge la page.'));
 });
+}
+</script>
+<style>
+#dodo{position:fixed;inset:0;z-index:99;background:#000;color:#4a4a4a;border:0;border-radius:0;width:100%;height:100%;min-height:0;cursor:default;display:block}
+#dodo span{position:absolute;font:300 44px/1 Figtree,system-ui,sans-serif;font-variant-numeric:tabular-nums;transform:translate(-50%,-50%)}
+</style>
+<button id="dodo" aria-label="Mode nuit, toucher pour afficher le board" hidden><span></span></button>
+<script>
+// Mode nuit : écran noir, une touche affiche le board pendant 1 minute
+{
+const d=document.getElementById('dodo'),t=d.firstElementChild,min=x=>{const[h,m]=x.split(':');return h*60+ +m};let eveil=0,avant=null;
+const nuit=()=>{const n=new Date,k=n.getHours()*60+n.getMinutes(),a=min(SOMMEIL.debut),b=min(SOMMEIL.fin);return a>b?k>=a||k<b:k>=a&&k<b};
+const go=()=>{const n=new Date,on=nuit();d.hidden=!on||Date.now()<eveil;
+  t.textContent=String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0');const m=n.getHours()*6+Math.floor(n.getMinutes()/10);t.style.left=30+m*17%41+'%';t.style.top=30+m*23%41+'%';
+  if(avant&&!on)fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'}).then(x=>x.ok&&location.reload()).catch(()=>{});avant=on};
+d.onclick=()=>{eveil=Date.now()+6e4;go()};addEventListener('pointerdown',()=>{if(d.hidden&&nuit())eveil=Date.now()+6e4});go();setInterval(go,2000);
 }
 </script></body></html>
