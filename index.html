@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Board</title>
+<meta name="robots" content="noindex"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Board"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Figtree:wght@300;400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--card:light-dark(#f8fbfad9,#0d2028c7);--ink:light-dark(#17333b,#e8f1f0);--mute:light-dark(#4d666c,#a5b9bb);--line:light-dark(#17333b1f,#e8f1f01f);--acc:light-dark(#1c6673,#93d3d2);--on:light-dark(#fff,#0c2329);--soft:light-dark(#1c667317,#93d3d21f);--late:light-dark(#ad4430,#ffa48f);--sea:light-dark(#dfeaec,#0a1a21);--land:light-dark(#a9cbd2,#2c5b69);--occ:light-dark(#dc9382,#a85643);--gain:light-dark(#8c2416,#ffc4b6);--loss:light-dark(#8a6206,#ffd76a);--halo:light-dark(#ffffffd9,#0a1a21c7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:#1f5f78;color:var(--ink);font:16px/1.4 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,p,ul,ol{margin:0;padding:0}ul{list-style:none}h2{font:500 25px/1.15 Newsreader,Georgia,serif}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;min-height:44px;border-radius:22px}
+a{color:inherit;text-decoration:none}a:hover b{text-decoration:underline}b{font-weight:500}[hidden]{display:none!important}
+:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#board{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;padding:max(14px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+#board>section{padding:16px 18px;display:flex;flex-direction:column;border-radius:24px}#board>section:not(#sky){background:var(--card)}
+#bg{position:fixed;inset:0;width:100%;height:100%;--s1:#1d5a77;--s2:#79b3bd;--w1:#8fc3c8;--w2:#5f9faa;--w3:#3c7f8d}
+[data-h=nuit]{color-scheme:dark;background:#0a1a2b!important}[data-h=nuit] #bg{--s1:#0a1a2b;--s2:#2b5068;--w1:#24475d;--w2:#19384c;--w3:#10293a}[data-h=matin] #bg{--s1:#356882;--s2:#efc9ae;--w1:#c9b3ab;--w2:#86999f;--w3:#507985}[data-h=soir] #bg{--s1:#2b4763;--s2:#e3a184;--w1:#a87f80;--w2:#6e6577;--w3:#3e4f66}
+.h{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;flex:none}
+.age{font-size:14px;opacity:.8;text-align:right}.sc{flex:1;overflow-y:auto;scrollbar-width:thin}.note{font-size:15px;opacity:.85;padding:8px 0}
+@media(min-width:700px){#board{grid-template-columns:repeat(10,minmax(0,1fr))}#sky{grid-column:1/-1}#cal,#todo{height:400px}#cal{grid-column:span 6}#todo{grid-column:span 4}#ukr{grid-column:1/-1;height:420px}#d3s{grid-column:1/-1}}
+@media(min-width:1000px){#board{height:100%;min-height:640px;grid-template-columns:minmax(300px,30%) repeat(10,minmax(0,1fr));grid-template-rows:204px minmax(0,calc(49% - 218px)) minmax(0,1fr)}#sky{grid-column:1;grid-row:1/3}#cal,#todo,#ukr,#d3s{height:auto}#cal{grid-row:1/3}#todo{grid-column:8/-1;grid-row:1}#ukr{grid-column:1/8;grid-row:3}#d3s{grid-column:8/-1;grid-row:2/4}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><svg id="bg" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gs" x2="0" y2="1"><stop offset=".12" stop-color="var(--s1)"/><stop offset=".8" stop-color="var(--s2)"/></linearGradient></defs><rect width="1200" height="800" fill="url(#gs)"/><path d="M0 500C200 440 380 560 620 520S1000 430 1200 490V800H0Z" fill="var(--w1)" opacity=".5"/><path d="M0 610C240 660 420 560 680 610S1040 680 1200 600V800H0Z" fill="var(--w2)" opacity=".6"/><path d="M0 730C260 680 480 770 740 730S1080 700 1200 750V800H0Z" fill="var(--w3)" opacity=".75"/></svg><main id="board">
+<style>
+#sky{color:#fff;position:relative;padding:8px 8px 4px!important;text-shadow:0 1px 10px #08202c59}
+#clock{font:300 clamp(70px,6.9vw,108px)/1 Figtree,system-ui,sans-serif;letter-spacing:-.045em;margin-left:-3px;font-variant-numeric:tabular-nums}
+#date{font-size:19px;font-weight:500;margin-top:2px}#date::first-letter{text-transform:uppercase}
+#wx{flex:1;display:flex;flex-direction:column;min-height:0;margin-top:8px}.now{display:flex;align-items:center;gap:10px}.now svg{width:46px;height:46px;flex:none}.now strong{font:300 44px/1 Figtree,system-ui,sans-serif;letter-spacing:-.03em}.now small{font-size:13px;font-weight:400;display:block}.now span{font-size:16px;font-weight:500;line-height:1.3}
+#curve{flex:1;min-height:150px;width:100%;display:block;overflow:visible}#curve text{fill:#fff;font:500 14px Figtree,system-ui,sans-serif;text-anchor:middle}#curve .lo{font-weight:400;opacity:.9}
+#sky .foot{position:absolute;top:6px;right:4px}#wage{display:none}#full{background:#ffffff26;padding:0 14px;font-weight:500;font-size:15px}
+@media(min-width:700px) and (max-width:999px){#sky{display:grid!important;grid-template-columns:1fr 1.5fr;column-gap:24px;grid-template-rows:auto 1fr;min-height:240px}#wx{grid-column:2;grid-row:1/3;margin-top:4px;padding-right:0}#sky .foot{top:auto;bottom:6px;left:4px;right:auto}}
+@media(max-width:699px){#sky{min-height:400px}}
+</style>
+<section id="sky" aria-label="Heure et météo"><h1 id="clock">--:--</h1><p id="date">Aujourd'hui</p><div id="wx"><p class="note" id="wn">Chargement de la météo…</p><div class="now" id="now"></div><svg id="curve" role="img" aria-label="Températures des prochains jours"></svg></div>
+<div class="foot"><span id="wage"></span><button id="full">Plein écran</button></div></section>
+<style>
+#cal .in{flex:1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;min-height:0}
+#cal .nav{display:flex;align-items:center}#cal .nav button{width:44px;font-size:24px;line-height:1}#cal .nav #tod{width:auto;padding:0 10px;font-size:15px;font-weight:500;color:var(--acc)}
+#grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:24px;grid-auto-rows:minmax(34px,1fr);text-align:center}#grid span{font-size:14px;color:var(--mute)}
+#grid button{min-height:0;border-radius:10px;padding:0;font-size:16px;font-weight:500;position:relative}#grid .out{color:var(--mute);opacity:.55}#grid [aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--acc)}#grid .t{background:var(--acc);color:var(--on)}
+#grid .e::after{content:"";position:absolute;left:50%;bottom:3px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--late)}#grid .t.e::after{background:currentColor}
+#ag{overflow-y:auto}#ag h3{font-size:14px;font-weight:600;color:var(--acc);margin:10px 0 2px}#ag h3:first-child{margin-top:0}#ag li{padding:3px 0;overflow-wrap:anywhere;font-weight:500}#ag small{font-size:14px;color:var(--mute);font-weight:400;display:block}
+@media(max-width:699px){#cal .in{grid-template-columns:minmax(0,1fr)}#grid{grid-auto-rows:44px}}
+</style>
+<section id="cal"><div class="h"><h2 id="mois">Calendrier</h2><div class="nav"><button id="tod" hidden>Aujourd'hui</button><button id="prev" aria-label="Mois précédent">‹</button><button id="next" aria-label="Mois suivant">›</button></div></div>
+<div class="in"><div id="grid"></div><div id="ag"><p class="note" id="cn" role="status">Chargement…</p><button id="cr" hidden style="color:var(--acc);font-weight:500">Réessayer</button><div id="al"></div></div></div></section>
+<style>
+#list li{display:flex;align-items:center;gap:12px;min-height:48px;border-bottom:1px solid color-mix(in srgb,currentColor 14%,transparent)}
+#list input{width:26px;height:26px;flex:none;margin:0;accent-color:var(--acc)}#list label{flex:1;padding:6px 0;font-weight:500;overflow-wrap:anywhere;line-height:1.3}#list small{display:block;font-weight:400;font-size:14px}#list .late{color:var(--late);font-weight:600}.ok label{text-decoration:line-through;opacity:.6}
+#list button{width:44px;flex:none;font-size:20px;opacity:.65}
+#add{display:flex;flex-wrap:wrap;gap:8px;padding-top:10px;flex:none}#add input{min-height:44px;border:0;border-radius:12px;background:var(--soft);padding:0 12px;flex:1 1 100%}#add #dt{flex:1 1 130px}#add button{background:var(--acc);color:var(--on);padding:0 16px;font-weight:600}
+#add button:disabled{opacity:.5}
+@media(min-width:1000px){#board>#todo{padding:10px 16px 12px}#todo .h{min-height:40px}#todo h2{font-size:22px}#todo .note{padding:2px 0}#list li{min-height:42px}#list label{padding:3px 0}#add{padding-top:6px}#add #nt{flex:1 1 100px}#add #dt{display:none}#add:has(#nt:not(:placeholder-shown)) #dt{display:block;order:3;flex:1 1 100%}#add button{padding:0 14px}}
+</style>
+<section id="todo"><div class="h"><h2>À faire</h2><button id="clr" hidden style="font-size:15px;font-weight:500">Effacer les cochées</button></div><div class="sc"><ul id="list"></ul><p class="note" id="tn" role="status">Chargement…</p></div>
+<form id="add"><input id="nt" placeholder="Ajouter une tâche" aria-label="Nouvelle tâche" maxlength="200" autocomplete="off" required><input id="dt" type="date" aria-label="Pour le (facultatif)"><button id="sv" disabled>Ajouter</button></form></section>
+<style>
+.news li a,.news li>div{display:block;padding:8px 0;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);line-height:1.3}.news small{font-size:14px;opacity:.82;display:block;margin-top:1px}.news b{font-size:17px}
+#brief{font:400 22px/1.22 Newsreader,Georgia,serif;margin:2px 0 8px}
+#uk dl{margin:0 0 8px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;font-size:16px}#uk dt{color:var(--acc);font-weight:600}#uk dd{margin:0}
+#board>#ukr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}.inf{display:flex;flex-direction:column;min-height:0}@media(max-width:699px){#board>#ukr{grid-template-columns:minmax(0,1fr)}#mv{flex:0 0 260px!important}}
+#map{position:relative;flex:1;display:flex;flex-direction:column;min-height:0}#mv{flex:1 1 0;min-height:0;width:100%;background:var(--sea);border-radius:18px;touch-action:none;cursor:grab;display:block}
+#mv text{fill:var(--ink);font-family:Figtree,system-ui,sans-serif;font-weight:600;paint-order:stroke;stroke:var(--halo);stroke-linejoin:round}#mv path{vector-effect:non-scaling-stroke}
+.mb{position:absolute;top:6px;right:6px;display:flex;flex-direction:column;align-items:flex-end;gap:5px}.mb button{min-height:38px;min-width:38px;padding:0 12px;background:light-dark(#fffffff0,#10272fe6);color:var(--ink);font-size:15px;font-weight:500}#mz,#md{font-size:21px;padding:0}#map:not(.big) #mz,#map:not(.big) #md{display:none}
+.mc{font-size:14px;line-height:1.35;padding-top:7px}.mc a{text-decoration:underline;white-space:nowrap}.mc i{font-style:normal;font-weight:600}
+#map.big{position:fixed;inset:0;z-index:9;background:light-dark(#f4f8f8,#0d2028);padding:0 0 12px}#map.big #mv{border-radius:0}#map.big .mc{font-size:17px;padding:10px 20px 0}#map.big .mb{top:16px;right:16px;gap:8px}#map.big .mb button{min-height:46px;min-width:46px}
+.seg{display:flex;gap:2px;margin-bottom:8px}.seg button{padding:0 clamp(9px,1.1vw,14px);font-weight:500;font-size:15px;opacity:.75}.seg [aria-pressed=true]{background:var(--soft);color:var(--acc);opacity:1}
+#d3s li b{display:block}#d3s .s{color:var(--acc);font-weight:600;opacity:1}#word{flex:none;background:var(--soft);border-radius:14px;padding:9px 12px;margin-top:8px;font-size:15px}#word strong{color:var(--acc)}
+</style>
+<section id="ukr"><div id="map"><svg id="mv" role="img" aria-label="Carte du front en Ukraine"></svg><div class="mb"><button id="mz" aria-label="Zoomer">+</button><button id="md" aria-label="Dézoomer">−</button><button id="mf">Pays</button><button id="mg">Agrandir</button></div><p class="mc"><span id="mt">Carte en attente.</span> <a href="https://deepstatemap.live/">DeepState en direct</a>. Météo : <a href="https://open-meteo.com/">Open-Meteo</a></p></div><div class="inf"><div class="h"><h2>Ukraine, le point</h2><span class="age" id="ua"></span></div><div class="sc" tabindex="0" aria-label="Ukraine"><p class="note" id="un">Chargement…</p><div id="uk" hidden><p id="brief"></p><div class="seg"><button id="s0" aria-pressed="true">Presse</button><button id="s1" aria-pressed="false">Telegram</button><button id="s2" aria-pressed="false">Situation</button></div><dl id="facts" hidden></dl><ul class="news" id="ul"></ul></div></div></div></section>
+<section id="d3s"><div class="h"><h2>Veille D3S</h2><span class="age" id="da"></span></div><div class="sc" tabindex="0" aria-label="Veille D3S"><p class="note" id="dn">Chargement…</p><ul class="news" id="dl"></ul></div><p id="word" hidden></p></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/polygon-clipping@0.15.7/dist/polygon-clipping.umd.min.js" defer></script>
+<script>
+// Réglages : change la ville ici
+const VILLE={nom:'Rennes',lat:48.11,lon:-1.68};
+</script>
+<script>
+// Données : tâches gardées sur l'iPad, météo Open-Meteo, carte DeepState (copie GitHub), actus dans les fichiers .json
+{
+const KEY='board-taches',read=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch{return{}}};let tasks=read(),onT,onF;const feeds={};
+const snap=o=>({metadata:{fromCache:false},empty:!Object.keys(o).length,docs:Object.entries(o).map(([id,v])=>({id,data:()=>v}))});
+const save=()=>{localStorage.setItem(KEY,JSON.stringify(tasks));onT?.(snap(tasks))},push=(k,v)=>{feeds[k]=v;onF?.(snap(feeds))};
+const db={collection:c=>({onSnapshot:f=>{if(c==='items'){onT=f;f(snap(tasks))}else{onF=f;f(snap(feeds))}}}),doc:p=>{const id=p.split('/')[1];return{set:async d=>{tasks={...tasks,[id]:d};save()},delete:async()=>{const t={...tasks};delete t[id];tasks=t;save()}}}};
+window.claude={use:async n=>n==='db'?db:null};
+const get=async u=>{const x=await fetch(u,{cache:'no-store'});if(!x.ok)throw Object.assign(new Error('HTTP '+x.status),{status:x.status});return x.json()},now=()=>new Date().toISOString();
+const code=c=>c<=1?'clear':c===2?'partly':c===3?'cloudy':c<=48?'fog':c<=57?'drizzle':c<=67?'rain':c<=77?'snow':c<=82?'rain':c<=86?'snow':'thunder';
+async function meteo(){const j=await get('https://api.open-meteo.com/v1/forecast?latitude='+VILLE.lat+'&longitude='+VILLE.lon+'&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,weather_code,precipitation_probability_max&forecast_days=7&timezone=auto'),d=j.daily;
+  push('meteo',{place:VILLE.nom,at:now(),now:{temp:j.current.temperature_2m,condition:code(j.current.weather_code)},days:d.time.map((t,i)=>({date:t,high:d.temperature_2m_max[i],low:d.temperature_2m_min[i],rain:d.precipitation_probability_max[i],condition:code(d.weather_code[i])}))})}
+const GEO='https://raw.githubusercontent.com/cyterat/deepstate-map-data/main/data/deepstatemap_data_';
+const near=async(ms,n)=>{for(let i=0;i<n;i++){const day=new Date(ms-i*864e5).toISOString().slice(0,10);try{const j=await get(GEO+day.replaceAll('-','')+'.geojson');return{day,g:j.features.flatMap(f=>f.geometry.type==='MultiPolygon'?f.geometry.coordinates:[f.geometry.coordinates])}}catch(e){if(e.status!==404)throw e}}throw new Error('Aucun relevé')};
+const rad=Math.PI/180,ring=r=>{let s=0;for(let i=0;i<r.length;i++){const a=r[i],b=r[(i+1)%r.length];s+=(a[0]-b[0])*(Math.sin(a[1]*rad)+Math.sin(b[1]*rad))/2}return Math.abs(s)*rad*6371**2},km=p=>ring(p[0])-p.slice(1).reduce((s,h)=>s+ring(h),0),sum=m=>m.reduce((s,p)=>s+km(p),0),one=v=>Math.round(v*10)/10;
+const path=(m,min)=>m.filter(p=>km(p)>=min).map(p=>p.map(r=>'M'+r.map(q=>Math.round(q[0]*1000)+','+Math.round(q[1]*1000)).join(' ')+'Z').join(' '));
+let last='';async function carte(){const a=await near(Date.now(),6);if(a.day===last)return;const b=await near(Date.parse(a.day)-7*864e5,4),pc=window.polygonClipping,gain=pc.difference(a.g,b.g),loss=pc.difference(b.g,a.g);last=a.day;
+  push('carte',{at:now(),day:a.day,since:b.day,km:Math.round(sum(a.g)),taken:one(sum(gain)),back:one(sum(loss)),held:path(a.g,.3),gain:path(gain,.15),loss:path(loss,.15)})}
+const news=async k=>push(k,await get(k+'.json?t='+Date.now()));
+const run=(f,min)=>{const go=()=>f().catch(e=>console.warn(e));go();setInterval(go,min*6e4);addEventListener('online',go)};
+addEventListener('load',()=>{run(meteo,20);run(carte,60);run(()=>news('ukraine'),20);run(()=>news('d3s'),20)});
+let lock;const awake=async()=>{try{if(!lock||lock.released)lock=await navigator.wakeLock?.request('screen')}catch{}};addEventListener('pointerdown',awake);document.addEventListener('visibilitychange',()=>document.visibilityState==='visible'&&awake());awake();
+if(navigator.standalone||matchMedia('(display-mode: standalone)').matches)document.getElementById('full').hidden=true;
+}
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const p2=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate()),loc=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},plus=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const fmt=(d,o)=>new Intl.DateTimeFormat('fr-FR',o).format(d),hm=d=>fmt(d,{hour:'2-digit',minute:'2-digit'}),today=()=>iso(new Date);
+const rel=k=>{const n=Math.round((loc(k)-loc(today()))/864e5);return n===0?"Aujourd'hui":n===1?'Demain':fmt(loc(k),{weekday:'long',day:'numeric',month:'long'}).replace(/^./,c=>c.toUpperCase())};
+const age=(s)=>{const d=new Date(s);return isNaN(d)?'':iso(d)===today()?'Mis à jour à '+hm(d):'Mis à jour le '+fmt(d,{day:'numeric',month:'short'})+' à '+hm(d)};
+const when=s=>{if(!s)return'';if(s.length<=10)return s===today()?"aujourd'hui":fmt(loc(s),{day:'numeric',month:'short'});const d=new Date(s);return isNaN(d)?'':iso(d)===today()?hm(d):fmt(d,{day:'numeric',month:'short'})+' '+hm(d)};
+const link=(u)=>{const a=el(String(u||'').startsWith('https://')?'a':'div');if(a.tagName==='A')a.href=u;return a};
+let items=[],ev={},db,mcp,sel=today(),view=new Date(new Date().getFullYear(),new Date().getMonth(),1),day=today(),wx,uk,d3,seg=0,stops=[],cerr='';
+const G={cl:'M5.600 15.600C3.700 15.600 2.200 14.100 2.200 12.200C2.200 10.500 3.500 9 5.200 8.800C6 6.400 7.900 4.600 10.200 4.600C12.900 4.600 15.100 6.800 15.500 9.600C16.900 9.900 17.800 11.200 17.800 12.600C17.800 14.300 16.600 15.600 15 15.600Z',hi:'M5.600 12.400C3.700 12.400 2.200 10.900 2.200 9C2.200 7.300 3.500 5.800 5.200 5.600C6 3.600 7.900 2.200 10.200 2.200C12.900 2.200 15.100 4.200 15.500 6.800C16.900 7.100 17.800 8.200 17.800 9.600C17.800 11.200 16.600 12.400 15 12.400Z',lo:'M5 17.400C3.300 17.400 2 16.100 2 14.400C2 12.900 3.100 11.600 4.600 11.400C5.300 9.600 7 8.400 9 8.400C11.400 8.400 13.300 10.100 13.700 12.400C14.900 12.700 15.800 13.700 15.800 14.900C15.800 16.300 14.700 17.400 13.300 17.400Z'};
+const S=(d,c,w)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`,F=(d,c)=>`<path d="${d}" fill="${c}"/>`;
+const C=[[/thunder|storm/,'Orage',F(G.hi,'#fff')+F('M10.800 13.200L7.600 16.600L9.800 16.600L9 19.400L12.600 15.600L10.200 15.600Z','#ffd76a')],[/snow|sleet|flurr|ice|hail/,'Neige',F(G.hi,'#fff')+S('M6 15.200v.1M10 15.200v.1M14 15.200v.1M8 17.800v.1M12 17.800v.1','#fff',1.8)],[/drizzle/,'Bruine',F(G.hi,'#fff')+S('M6 14.800l-.3 1M10 16.600l-.3 1M14 14.800l-.3 1','#bfe6ff',1.5)],[/rain|shower/,'Pluie',F(G.hi,'#fff')+S('M6.400 14.600l-1 3.200M10.400 14.600l-1 3.200M14.400 14.600l-1 3.200','#bfe6ff',1.500)],[/fog|mist|haz/,'Brouillard',F(G.hi,'#fff')+S('M4 14.900h10M6 17.600h10','#fff',1.500)],[/partly|fair|mostly_clear|mostly_sunny/,'Éclaircies','<circle cx="13" cy="7" r="4" fill="#ffd76a"/>'+F(G.lo,'#fff')],[/clear|sun/,'Ciel dégagé','<circle cx="10" cy="10" r="4.200" fill="#ffd76a"/>'+S('M10 2v1.500M10 16.500V18M2 10h1.500M16.500 10H18M4.300 4.300l1.100 1.100M14.600 14.600l1.100 1.100M15.700 4.300l-1.100 1.100M5.400 14.600l-1.100 1.100','#ffd76a',1.400)]];
+const cond=c=>C.find(x=>x[0].test(String(c)))||[0,/wind/.test(String(c))?'Vent':'Nuageux',F(G.cl,'#fff')];
+const glyph=c=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 20 20');s.setAttribute('role','img');s.setAttribute('aria-label',cond(c)[1]);s.innerHTML=cond(c)[2];return s};
+const deg=v=>Math.round(+v)+'°';
+function tick(){const n=new Date,h=n.getHours();$('clock').textContent=p2(h)+':'+p2(n.getMinutes());$('date').textContent=fmt(n,{weekday:'long',day:'numeric',month:'long'});document.body.dataset.h=h<7||h>=19?'nuit':h<10?'matin':h<17?'jour':'soir';
+  if(today()!==day){const was=day;day=today();if(sel===was){sel=day;view=new Date(n.getFullYear(),n.getMonth(),1)}cal();todo();agenda();weather();news()}}
+function weather(){
+  const ds=(wx?.days||[]).filter(d=>d.date>=today());$('now').replaceChildren();$('curve').replaceChildren();$('wage').textContent=wx?age(wx.at):'';
+  if(!ds.length){$('wn').hidden=false;$('wn').textContent=wx?'La météo enregistrée est périmée.':db?'Pas encore de météo.':'Chargement de la météo…';return}$('wn').hidden=true;
+  const fresh=wx.now&&Date.now()-new Date(wx.at)<108e5,d=ds[0],isT=d.date===today(),c=fresh?wx.now.condition:d.condition,t=el('span');
+  t.append(el('div','',(wx.place||'')+', '+cond(c)[1].toLowerCase()),el('div','',(isT?'':rel(d.date)+' : ')+deg(d.low)+' à '+deg(d.high)+(d.rain==null?'':', pluie '+Math.round(d.rain)+'\u00a0%')));if(wx.source)t.append(el('small','',wx.source+', prévision du '+fmt(new Date(wx.at),{day:'numeric',month:'short'})));
+  $('now').append(glyph(c),el('strong','',deg(fresh?wx.now.temp:d.high)),t);
+  curve(ds.slice(0,6));
+}
+function curve(l){
+  const v=$('curve'),W=v.clientWidth,H=v.clientHeight,N='http://www.w3.org/2000/svg',mk=(t,a,x)=>{const e=document.createElementNS(N,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e};if(!W||!H||l.length<2){v.replaceChildren();return}
+  const hi=l.map(d=>+d.high),lo=l.map(d=>+d.low),mx=Math.max(...hi),mn=Math.min(...lo),t=68,b=H-26,X=i=>22+i*(W-44)/(l.length-1),Y=d=>t+(mx-d)/Math.max(4,mx-mn)*(b-t);
+  const line=a=>a.map((d,i)=>{if(!i)return X(0)+' '+Y(d);const m=(X(i-1)+X(i))/2;return'C'+m+' '+Y(a[i-1])+' '+m+' '+Y(d)+' '+X(i)+' '+Y(d)}).join('');
+  const back=[...lo].map((d,i)=>[X(i),Y(d)]).reverse().map(([x,y],i,a)=>{if(!i)return'L'+x+' '+y;const m=(a[i-1][0]+x)/2;return'C'+m+' '+a[i-1][1]+' '+m+' '+y+' '+x+' '+y}).join('');
+  v.setAttribute('viewBox','0 0 '+W+' '+H);const out=[mk('path',{d:'M'+line(hi)+back+'Z',fill:'#fff',opacity:.17}),mk('path',{d:'M'+line(lo),fill:'none',stroke:'#fff','stroke-width':1.5,opacity:.55}),mk('path',{d:'M'+line(hi),fill:'none',stroke:'#fff','stroke-width':3,'stroke-linecap':'round'})];
+  l.forEach((d,i)=>{const g=glyph(d.condition);g.setAttribute('x',X(i)-13);g.setAttribute('y',19);g.setAttribute('width',26);g.setAttribute('height',26);out.push(mk('text',{x:X(i),y:14},d.date===today()?'Auj.':fmt(loc(d.date),{weekday:'short'}).replace('.','')),g,mk('circle',{cx:X(i),cy:Y(hi[i]),r:i?3.500:5,fill:i?'#fff':'#ffd76a'}),mk('text',{x:X(i),y:Y(hi[i])-9},deg(hi[i])),mk('text',{x:X(i),y:Y(lo[i])+18,class:'lo'},deg(lo[i])))});v.replaceChildren(...out);
+}
+const evs=()=>Object.values(ev).flat(),on=k=>[...items.filter(x=>x.date===k&&!x.fait).map(x=>({title:x.titre,time:'À faire'})),...evs().filter(e=>e.from<=k&&k<=e.to).sort((a,b)=>a.time.localeCompare(b.time)).map(e=>({...e,time:e.time&&e.from===k?e.time:'Journée'}))];
+function cal(){
+  $('mois').textContent=fmt(view,{month:'long',year:'numeric'}).replace(/^./,c=>c.toUpperCase());$('tod').hidden=sel===today()&&iso(view).slice(0,7)===today().slice(0,7);
+  const s=plus(view,-((view.getDay()+6)%7)),n=Math.ceil(((view.getDay()+6)%7+new Date(view.getFullYear(),view.getMonth()+1,0).getDate())/7)*7;
+  $('grid').replaceChildren(...['L','M','M','J','V','S','D'].map(x=>el('span','',x)),...Array.from({length:n},(_,i)=>{const d=plus(s,i),k=iso(d),has=on(k).length,b=el('button',(d.getMonth()!==view.getMonth()?'out ':'')+(k===today()?'t ':'')+(has?'e':''),d.getDate());
+    b.setAttribute('aria-pressed',k===sel);b.setAttribute('aria-label',fmt(d,{weekday:'long',day:'numeric',month:'long'})+(has?', '+has+' élément'+(has>1?'s':''):''));b.onclick=()=>{sel=k;cal()};return b}));
+  const blk=(k,l)=>{const u=el('ul');u.append(...l.map(e=>{const li=el('li'),a=e.url?link(e.url):el('div');a.append(el('small','',e.time),e.title);li.append(a);return li}));return[el('h3','',rel(k)),u]},out=[],first=on(sel);
+  out.push(...(first.length?blk(sel,first):[el('h3','',rel(sel)),el('p','note','Rien de prévu.')]));
+  for(let i=1,c=0;i<=30&&c<5;i++){const k=iso(plus(loc(sel),i)),l=on(k);if(l.length){out.push(...blk(k,l));c++}}
+  $('al').replaceChildren(...out);$('cn').hidden=!cerr;$('cn').textContent=cerr;
+}
+$('prev').onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()-1,1);cal();agenda()};$('next').onclick=()=>{view=new Date(view.getFullYear(),view.getMonth()+1,1);cal();agenda()};
+$('tod').onclick=()=>{sel=today();view=new Date(new Date().getFullYear(),new Date().getMonth(),1);cal();agenda()};
+const CALS=['','3h8lbb1p08me3jt9skqf6mjcf8@group.calendar.google.com','fr.french#holiday@group.v.calendar.google.com'];
+const feries=y=>{const a=y%19,b=Math.floor(y/100),c=y%100,d=(19*a+b-Math.floor(b/4)-Math.floor((b-Math.floor((b+8)/25)+1)/3)+15)%30,e=(32+2*(b%4)+2*Math.floor(c/4)-d-c%4)%7,f=Math.floor((a+11*d+22*e)/451),n=d+e-7*f+114,P=new Date(y,Math.floor(n/31)-1,n%31+1),F=(k,t)=>({title:t,from:k,to:k,time:''}),M=(k,t)=>F(iso(plus(P,k)),t);return[F(y+'-01-01',"Jour de l'an"),M(1,'Lundi de Pâques'),F(y+'-05-01','Fête du Travail'),F(y+'-05-08','Victoire de 1945'),M(39,'Ascension'),M(50,'Lundi de Pentecôte'),F(y+'-07-14','Fête nationale'),F(y+'-08-15','Assomption'),F(y+'-11-01','Toussaint'),F(y+'-11-11','Armistice'),F(y+'-12-25','Noël')]};
+const req=id=>({...(id&&{calendarId:id}),startTime:iso(plus(view,-7))+'T00:00:00',endTime:iso(plus(view,75))+'T00:00:00',orderBy:'startTime',pageSize:250});
+const why=e=>({needs_reauth:'La connexion à Google Agenda a expiré : reconnecte-la dans Claude.',server_not_connected:"Google Agenda n'est pas connecté dans Claude.",consent_required:'Autorise cette page à lire Google Agenda.',approval_required:'Autorise cette page à lire Google Agenda.'}[e.code]||'Google Agenda ne répond pas pour le moment.');
+function agenda(){
+  if(!mcp)return;stops.forEach(f=>f?.());
+  stops=CALS.map((id,i)=>mcp.watchTool('Google Calendar','list_events',req(id),r=>{
+    if(r.type==='error'){if(i===0){cerr=why(r.error);$('cr').hidden=false;if(/needs_reauth|not_connected|consent|approval|blocked|manifest|user_changed/.test(r.error.code))ev={};cal()}return}
+    if(i===0){cerr='';$('cr').hidden=true}
+    ev[i]=(r.result.payload?.events||[]).filter(e=>e.start&&e.status!=='cancelled').map(e=>{const all=!e.start.dateTime,s=all?loc(e.start.date):new Date(e.start.dateTime);let f=all?plus(loc(e.end?.date||e.start.date),-1):new Date(new Date(e.end?.dateTime||e.start.dateTime)-1);if(f<s)f=s;return{title:e.summary||'(sans titre)',from:iso(s),to:iso(f),time:all?'':hm(s),url:e.htmlLink}});cal();
+  },{refetchInterval:i===2?36e5:3e5}));
+}
+$('cr').onclick=async()=>{$('cr').hidden=true;try{await mcp.callTool('Google Calendar','list_events',req(''),{cache:false})}catch{}agenda()};
+function todo(){
+  const l=[...items].sort((a,b)=>!!a.fait-!!b.fait||(a.date||'9').localeCompare(b.date||'9')||(a.cree||0)-(b.cree||0));
+  $('list').replaceChildren(...l.map(x=>{const li=el('li',x.fait?'ok':''),c=el('input'),lb=el('label','',x.titre),r=el('button','','×'),late=x.date&&x.date<today()&&!x.fait;c.type='checkbox';c.id='c'+x.id;lb.htmlFor=c.id;c.checked=!!x.fait;c.onchange=()=>put({...x,fait:c.checked});
+    if(x.date)lb.append(el('small',late?'late':'',late?'En retard, '+fmt(loc(x.date),{day:'numeric',month:'long'}):rel(x.date)));r.setAttribute('aria-label','Supprimer : '+x.titre);r.onclick=()=>del([x]);li.append(c,lb,r);return li}));
+  $('clr').hidden=!items.some(x=>x.fait);if(db){$('tn').hidden=!!l.length;$('tn').textContent='Rien à faire. Ajoute ta première tâche en dessous.'}
+}
+const oops=t=>{$('tn').hidden=false;$('tn').textContent=t};
+const put=async x=>{const{id,...d}=x;try{await db.doc('items/'+id).set(d);return true}catch{todo();oops("L'enregistrement a échoué. Réessaie.");return false}};
+const del=async l=>{try{for(const x of l)await db.doc('items/'+x.id).delete()}catch{oops('La suppression a échoué. Réessaie.')}};
+$('clr').onclick=()=>del(items.filter(x=>x.fait));
+$('add').onsubmit=async e=>{e.preventDefault();const t=$('nt').value.trim();if(!t||!db)return;$('sv').disabled=true;if(await put({id:crypto.randomUUID(),titre:t,date:$('dt').value,fait:false,cree:Date.now()})){$('nt').value='';$('dt').value=''}$('sv').disabled=false};
+function news(){
+  if(uk){$('un').hidden=true;$('uk').hidden=false;$('ua').textContent=age(uk.at);$('brief').textContent=uk.brief||'';
+    const f=[['Rapport de force',[uk.edge,uk.why].filter(Boolean).join('. ')],['Front',uk.front?.title&&uk.front.title+' ('+when(uk.front.time)+')',uk.front?.url],['Moscou vise',uk.moscow],['Kyiv vise',uk.kyiv],['Bilan',uk.forces]].filter(x=>x[1]);
+    $('facts').replaceChildren(...f.flatMap(([a,b,u])=>{const d=el('dd'),l=link(u);l.append(b);if(u)l.style.textDecoration='underline';d.append(l);return[el('dt','',a),d]}));
+    for(const i of[0,1,2])$('s'+i).setAttribute('aria-pressed',seg===i);$('facts').hidden=seg!==2;$('ul').hidden=seg===2;const l=(seg===1?uk.telegram:uk.items)||[];
+    $('ul').replaceChildren(...(l.length?l.map(x=>{const li=el('li'),a=link(x.url);a.append(el('b','',x.title),el('small','',[x.source,when(x.time)].filter(Boolean).join(', ')));li.append(a);return li}):[el('li','note','Rien de neuf.')]))}
+  if(d3){$('dn').hidden=true;$('da').textContent=age(d3.at);$('dl').replaceChildren(...(d3.items||[]).map(x=>{const li=el('li'),a=link(x.url),s=el('small'),q=el('span','s',String(x.sector||'').toLowerCase().replace(/^./,c=>c.toUpperCase()));q.textContent=q.textContent.replace('Métier','Métier D3S');s.append(q,' · '+[x.source,when(x.day)].filter(Boolean).join(', '));a.append(el('b','',x.title),s);li.append(a);return li}));
+    $('word').hidden=!d3.word;$('word').replaceChildren(el('strong','',d3.word),' : '+(d3.meaning||''))}
+}
+for(const i of[0,1,2])$('s'+i).onclick=()=>{seg=i;news()};
+
+// Carte : x = longitude x 660, y = -latitude x 1000
+const UKR=[3176,5210,3191,5203,3223,5208,3239,5233,3291,5224,3318,5237,3351,5229,3380,5235,3407,5216,3410,5195,3441,5178,3409,5167,3431,5133,3419,5125,3508,5121,3514,5106,3536,5103,3528,5094,3547,5067,3538,5062,3561,5035,3611,5042,3659,5020,3742,5043,3800,4990,3830,5006,3894,4980,3916,4987,3980,4954,4012,4959,4014,4925,3967,4897,4005,4885,3978,4881,3963,4859,3986,4856,3992,4838,3982,4831,3999,4825,3973,4782,3888,4786,3873,4768,3832,4759,3814,4704,3755,4708,3734,4688,3723,4694,3685,4680,3677,4664,3670,4678,3628,4661,3590,4665,3500,4607,3534,4634,3519,4651,3511,4630,3481,4617,3533,4537,3552,4530,3583,4547,3599,4536,3628,4548,3664,4535,3644,4527,3644,4507,3585,4499,3551,4511,3508,4479,3450,4474,3396,4438,3337,4458,3357,4462,3354,4512,3248,4541,3317,4578,3369,4586,3378,4593,3362,4595,3361,4615,3342,4605,3321,4613,3324,4622,3312,4614,3250,4608,3179,4629,3205,4641,3175,4650,3169,4643,3151,4659,3232,4646,3265,4665,3234,4656,3202,4663,3198,4701,3174,4726,3197,4694,3189,4664,3149,4663,3161,4683,3151,4675,3144,4680,3142,4663,3085,4655,3020,4586,2997,4584,2973,4561,2963,4582,2971,4522,2957,4539,2932,4544,2893,4528,2879,4532,2878,4523,2858,4525,2820,4547,2850,4551,2847,4566,2874,4595,2896,4600,2895,4645,2918,4654,2920,4636,2946,4648,2962,4636,2971,4647,2983,4634,3013,4642,2990,4653,2993,4681,2956,4695,2956,4732,2941,4728,2916,4745,2924,4787,2912,4798,2895,4793,2880,4811,2857,4815,2848,4806,2841,4817,2832,4814,2836,4824,2809,4824,2758,4849,2721,4836,2683,4839,2677,4829,2630,4821,2617,4799,2526,4790,2490,4771,2454,4794,2346,4797,2314,4810,2288,4795,2280,4809,2261,4810,2227,4840,2213,4840,2214,4857,2256,4909,2287,4901,2268,4916,2264,4953,2277,4967,2368,5037,2398,5040,2411,5054,2396,5081,2414,5086,2364,5130,2362,5162,2398,5159,2439,5188,2577,5193,2715,5176,2727,5159,2769,5159,2771,5146,2783,5161,2807,5156,2821,5165,2833,5153,2860,5155,2873,5140,2906,5163,2932,5137,2964,5149,3015,5148,3054,5124,3065,5137,3052,5160,3092,5206],REG=[[3340,5234,3333,5215,3348,5207,3306,5179,3319,5152,3312,5137,3300,5138,3307,5125,3294,5110,3321,5105,3306,5054],[3306,5054,3273,5036,3214,5035],[3306,5054,3373,5046,3421,5054,3447,5011,3491,5015],[3214,5035,3186,5062,3133,5051,3109,5077,3074,5076,3078,5084,3051,5101,3055,5124],[3214,5035,3207,5024],[2555,5192,2566,5189,2551,5170,2556,5135,2582,5138,2610,5099,2583,5063,2536,5068,2529,5054,2513,5055,2520,5038,2506,5029],[2506,5029,2451,5041,2450,5055,2411,5063],[2506,5029,2520,5029,2519,5010,2537,5001],[2767,5149,2760,5139,2750,5144,2720,5100,2719,5054],[2719,5054,2681,5050,2623,5015],[2719,5054,2730,5048,2724,5038,2761,5025,2766,5003,2754,4991,2787,4976],[2623,5015,2622,5026,2595,5026,2545,5016,2537,5001],[2623,5015,2619,4891,2638,4852],[2537,5001,2539,4988,2509,4982,2510,4973,2471,4949],[2935,5138,2930,5113,2949,5107,2939,5097,2959,5071,2943,5042,2957,5041,2973,5012,2973,4994,2944,4980,2945,4965],[2945,4965,2899,4959,2884,4988,2872,4979,2787,4976],[2945,4965,2952,4933,2970,4923],[2787,4976,2772,4950,2789,4916,2749,4912,2737,4863],[3207,5024,3172,4985,3121,4985,3116,4956,3091,4935,3044,4935,3038,4923,3015,4933,2986,4917,2970,4923],[3207,5024,3227,5016,3237,4986,3275,4959,3279,4926],[2970,4923,2959,4903,2996,4866,2996,4846,3008,4846],[2286,4901,2298,4886,2353,4872],[2353,4872,2392,4847,2413,4853,2415,4837,2449,4827,2464,4806,2457,4794],[2353,4872,2369,4909,2442,4919,2428,4930,2443,4951,2471,4949],[2493,4771,2499,4810,2537,4838,2559,4839,2564,4868],[2564,4868,2638,4852],[2564,4868,2547,4886,2525,4878,2525,4893,2517,4887,2490,4904,2498,4910,2486,4912,2471,4949],[2638,4852,2661,4845,2672,4859,2686,4854,2737,4863],[2737,4863,2750,4847],[2886,4800,2908,4814,2968,4809,2977,4820],[2977,4820,3029,4814],[2977,4820,2978,4836,3008,4846],[3029,4814,3022,4800,3042,4765,3078,4763,3092,4728,3115,4727,3112,4718,3130,4710,3122,4698,3103,4695,3119,4663],[3029,4814,3106,4822,3151,4806,3175,4810,3186,4780,3214,4775,3223,4782,3264,4780,3269,4797,3289,4804,3304,4797],[3008,4846,3057,4856,3070,4877,3133,4872,3154,4892,3189,4886,3233,4909,3252,4893,3278,4896,3279,4926],[3569,5034,3491,5015],[3491,5015,3487,4994,3517,4985,3548,4956,3528,4932,3497,4928,3498,4916],[3802,4991,3785,4923],[3785,4923,3754,4923,3761,4915,3703,4876,3670,4879,3673,4863],[3785,4923,3807,4915,3801,4895,3828,4884,3826,4854,3848,4836,3842,4829,3903,4801,3904,4786],[3673,4863,3647,4865,3628,4853,3595,4897,3546,4897,3498,4916],[3673,4863,3675,4853,3689,4857,3681,4833,3693,4820,3684,4803,3658,4807,3658,4784],[3498,4916,3441,4908,3424,4875,3392,4887],[3704,4688,3712,4703,3686,4719,3722,4746,3675,4760,3658,4784],[3658,4784,3610,4784,3596,4809,3485,4812,3492,4753,3459,4757,3420,4748],[3363,4612,3367,4622,3380,4620,3446,4596,3469,4597,3481,4578,3500,4573],[3182,4648,3185,4652],[3196,4672,3254,4687,3294,4686,3281,4688,3306,4702,3292,4710,3314,4722,3309,4758],[3309,4758,3334,4750,3356,4758,3364,4749,3420,4748],[3309,4758,3299,4760,3304,4797],[3420,4748,3430,4727,3451,4731,3456,4701,3480,4684,3463,4669,3503,4646,3511,4630],[3304,4797,3324,4817,3327,4810,3351,4824,3345,4853,3382,4866,3357,4879,3383,4876,3392,4887],[3392,4887,3338,4894,3334,4904,3279,4926]];
+const TOWNS=[['Kyiv',30.52,50.45],['Kharkiv',36.23,49.99],['Dnipro',35.04,48.46],['Zaporijjia',35.14,47.84],['Donetsk',37.8,48],['Odessa',30.72,46.48],['Lviv',24.03,49.84],['Kherson',32.62,46.64],['Louhansk',39.31,48.57],['Marioupol',37.54,47.1],['Kramatorsk',37.56,48.74],['Soumy',34.8,50.91],['Melitopol',35.36,46.99],['Pokrovsk',37.18,48.28],['Koupiansk',37.61,49.71],['Kostiantynivka',37.71,48.53],['Houliaïpole',36.26,47.66],['Lyman',37.81,48.99],['Siversk',38.1,48.87],['Orikhiv',35.79,47.57],['Dobropillia',37.08,48.47],['Vovtchansk',36.94,50.29],['Sébastopol',33.52,44.6],['Simferopol',34.1,44.95]];
+const NS='http://www.w3.org/2000/svg',sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e},mv=$('mv'),gm=sv('g',{}),gt=sv('g',{});mv.append(gm,gt);
+const VF={x:24090,y:-48480,w:0,h:3300,s:1},VP={x:20570,y:-48380,w:12600,h:8500};let mode='front',V=null,carte=null;
+const pts=a=>a.reduce((s,v,i)=>s+(i%2?','+(-v*10):(i?' ':'')+(v*6.6).toFixed(0)),'M');
+const safe=p=>/^[MZ\d,.\- ]+$/.test(p)?p:'';
+function drawMap(){
+  gm.replaceChildren(sv('path',{d:pts(UKR)+'Z',fill:'var(--land)'}));const g=sv('g',{transform:'scale(.66,-1)'}),add=(l,c)=>{for(const p of l||[])g.append(sv('path',{d:safe(String(p)),fill:c,'fill-rule':'evenodd'}))};
+  if(carte){add(carte.held,'var(--occ)');add(carte.gain,'var(--gain)');add(carte.loss,'var(--loss)')}gm.append(g);
+  gm.append(sv('path',{d:REG.map(pts).join(''),fill:'none',stroke:'var(--halo)','stroke-opacity':.55,'stroke-width':.8}),sv('path',{d:pts(UKR)+'Z',fill:'none',stroke:'var(--halo)','stroke-width':1}));
+  if(!carte)return;const n=v=>new Intl.NumberFormat('fr-FR',{maximumFractionDigits:1}).format(v),dj=k=>fmt(loc(k),{day:'numeric',month:'short'}),t=$('mt');t.replaceChildren();
+  const i1=el('i','','+'+n(carte.taken)+' km² pour Moscou'),i2=el('i','','+'+n(carte.back)+' km² pour Kyiv');i1.style.color='var(--gain)';i2.style.color='var(--loss)';
+  t.append('Relevé du '+dj(carte.day)+' : environ '+n(Math.round(carte.km/100)*100)+' km² occupés, Crimée comprise. Depuis le '+dj(carte.since)+' : ',i1,', ',i2,'.');
+}
+function frame(){
+  const W=mv.clientWidth,H=mv.clientHeight;if(!W||!H)return;
+  if(!V){const b=mode==='front'?VF:VP;V={x:b.x,y:b.y,k:Math.max(b.h/H,b.w/W)}}
+  V.k=Math.min(Math.max(V.k,.6),12000/Math.min(W,H));V.x=Math.min(Math.max(V.x,14500),26600);V.y=Math.min(Math.max(V.y,-52400),-44300);
+  mv.setAttribute('viewBox',[V.x-W*V.k/2,V.y-H*V.k/2,W*V.k,H*V.k].join(' '));
+  const f=$('map').classList.contains('big')?16:13,used=[[W-(f>14?130:100),0,W,f>14?230:92]],out=[];
+  for(const p of[...(carte?.gain||[]).map(x=>[x,'var(--gain)']),...(carte?.loss||[]).map(x=>[x,'var(--loss)'])]){const m=/M(-?\d+),(-?\d+)/.exec(p[0]);if(m)out.push(sv('circle',{cx:m[1]*.66,cy:-m[2],r:9*V.k,fill:'none',stroke:p[1],'stroke-width':2*V.k}))}
+  for(const[n,a,b]of TOWNS){const x=a*660,y=-b*1000,px=(x-V.x)/V.k+W/2,py=(y-V.y)/V.k+H/2,w=n.length*f*.58+12;if(px<4||px+w>W||py<f||py>H-6)continue;const bx=[px-4,py-f*.8,px+w,py+f*.6];if(used.some(u=>bx[0]<u[2]&&bx[2]>u[0]&&bx[1]<u[3]&&bx[3]>u[1]))continue;used.push(bx);
+    const t=sv('text',{x:x+7*V.k,y:y+f*.34*V.k,'font-size':f*V.k,'stroke-width':3*V.k});t.textContent=n;out.push(sv('circle',{cx:x,cy:y,r:2.8*V.k,fill:'var(--ink)'}),t)}
+  gt.replaceChildren(...out);$('mf').textContent=mode==='front'?'Pays':'Front';
+}
+const zoom=(q,cx,cy)=>{const W=mv.clientWidth,H=mv.clientHeight,dx=(cx??W/2)-W/2,dy=(cy??H/2)-H/2,k=Math.min(Math.max(V.k*q,.6),12000/Math.min(W,H));V.x+=dx*(V.k-k);V.y+=dy*(V.k-k);V.k=k;frame()};
+$('mz').onclick=()=>zoom(.6);$('md').onclick=()=>zoom(1.6);$('mf').onclick=()=>{mode=mode==='front'?'pays':'front';V=null;frame()};
+const big=b=>{$('map').classList.toggle('big',b);$('mg').textContent=b?'Fermer':'Agrandir';V=null;frame()};$('mg').onclick=()=>big(!$('map').classList.contains('big'));addEventListener('keydown',e=>{if(e.key==='Escape')big(false)});
+const P=new Map();mv.onpointerdown=e=>{P.set(e.pointerId,[e.offsetX,e.offsetY]);mv.setPointerCapture(e.pointerId)};mv.onpointerup=mv.onpointercancel=e=>P.delete(e.pointerId);
+mv.onpointermove=e=>{const a=P.get(e.pointerId);if(!a||!V)return;const o=[...P.entries()].find(z=>z[0]!==e.pointerId)?.[1],n=[e.offsetX,e.offsetY];P.set(e.pointerId,n);
+  if(o){const d0=Math.hypot(a[0]-o[0],a[1]-o[1]),d1=Math.hypot(n[0]-o[0],n[1]-o[1]);if(d0>5&&d1>5)zoom(d0/d1,(n[0]+o[0])/2,(n[1]+o[1])/2)}else{V.x-=(n[0]-a[0])*V.k;V.y-=(n[1]-a[1])*V.k;frame()}};
+mv.addEventListener('wheel',e=>{if(!$('map').classList.contains('big'))return;e.preventDefault();zoom(e.deltaY>0?1.15:.87,e.offsetX,e.offsetY)},{passive:false});
+const rc=new ResizeObserver(()=>weather());rc.observe($('curve'));drawMap();const rm=new ResizeObserver(()=>{V=null;frame()});rm.observe(mv);
+$('full').onclick=async()=>{const d=document,r=d.documentElement;try{if(d.fullscreenElement||d.webkitFullscreenElement)await(d.exitFullscreen||d.webkitExitFullscreen).call(d);else await(r.requestFullscreen||r.webkitRequestFullscreen).call(r)}catch{$('full').textContent='Plein écran indisponible ici'}try{await navigator.wakeLock?.request('screen')}catch{}};
+tick();cal();todo();weather();setInterval(tick,5000);
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({nt:$('nt').value,dt:$('dt').value,seg}));const start=s=>{if(!s)return;$('nt').value=s.nt||'';$('dt').value=s.dt||'';seg=[0,1,2].includes(s.seg)?s.seg:0;news()};hot?.ready?hot.ready(start):start(hot?.data);
+const use=n=>window.claude?.use?window.claude.use(n).catch(()=>null):Promise.resolve(null);
+use('mcp').then(m=>{mcp=m;if(m)agenda();else{ev[2]=[0,1].flatMap(k=>feries(new Date().getFullYear()+k));cal()}});
+use('db').then(d=>{
+  const bad=t=>{oops(t);if(!wx)$('wn').textContent=t;if(!uk)$('un').textContent=t;if(!d3)$('dn').textContent=t};if(!d)return bad('Données indisponibles.');
+  const late=setTimeout(()=>bad('Les données tardent à arriver. Nouvel essai en cours.'),10000);
+  d.collection('items').onSnapshot(s=>{if(s.metadata.fromCache&&s.empty)return;clearTimeout(late);db=d;$('sv').disabled=false;items=s.docs.map(x=>({...x.data(),id:x.id}));todo();cal()},()=>{clearTimeout(late);$('sv').disabled=true;bad('Connexion perdue. Recharge la page.')});
+  d.collection('feeds').onSnapshot(s=>{if(s.metadata.fromCache&&s.empty)return;for(const x of s.docs){const v=x.data();if(x.id==='meteo')wx=v;if(x.id==='ukraine')uk=v;if(x.id==='carte'&&v.at!==carte?.at){carte=v;drawMap();frame()}if(x.id==='d3s')d3=v}weather();news();if(!uk)$('un').textContent='Pas encore de données.';if(!d3)$('dn').textContent='Pas encore de données.'},()=>bad('Connexion perdue. Recharge la page.'));
+});
+}
+</script></body></html>

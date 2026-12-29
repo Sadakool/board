@@ -1,0 +1,63 @@
+{
+ "at": "2026-12-29T18:19:17Z",
+ "items": [
+  {
+   "day": "2026-12-23",
+   "sector": "HANDICAP",
+   "source": "Ministère",
+   "title": "Serafin-PH confirmée au 1er janvier 2027",
+   "url": "https://handicap.gouv.fr/la-reforme-serafin-ph-entre-en-vigueur-au-1er-janvier-2027"
+  },
+  {
+   "day": "2026-12-23",
+   "sector": "GRAND ÂGE",
+   "source": "SanteMatin",
+   "title": "Ehpad : forfait unique et fin de l'APA votés pour 2028",
+   "url": "https://www.santematin.fr/apa-ehpad-2028-forfait-soins-autonomie-participation-residents"
+  },
+  {
+   "day": "2026-12-24",
+   "sector": "GRAND ÂGE",
+   "source": "SanteMatin",
+   "title": "Médico-social : objectif 2026 réduit de 184,6 M€",
+   "url": "https://www.santematin.fr/cnsa-objectif-depenses-autonomie-2026-baisse-184-millions"
+  },
+  {
+   "day": "2026-12-23",
+   "sector": "MÉTIER",
+   "source": "CHFO",
+   "title": "D3S : 1 poste de chef et 2 d'adjoint au JO du 23/12",
+   "url": "https://www.chfo.org/2026/12/23/d3-avis-de-vacance-emplois-jo-du-23-decembre-2026/"
+  },
+  {
+   "day": "2026-12-28",
+   "sector": "ENFANCE",
+   "source": "D. Dubasque",
+   "title": "Loi protection des enfants : Unicef et Cnape critiques",
+   "url": "https://dubasque.org/revue-de-presse-protection-de-lenfance-la-loi-est-adoptee-autant-de-rsa-que-dallocataires-lassistante-sociale-perd-le-nord"
+  },
+  {
+   "day": "2026-12-24",
+   "sector": "HÔPITAL",
+   "source": "BO Santé",
+   "title": "Élèves directeurs d'hôpital : liste d'aptitude 2027",
+   "url": "https://bulletins-officiels.social.gouv.fr/arrete-du-14-decembre-2026-etablissant-la-liste-des-eleves-directeurs-et-des-eleves-directrices-dhopital-inscrits-sur-la-liste-daptitude-compter-du-1er-janvier-2027"
+  },
+  {
+   "day": "2026-12-23",
+   "sector": "MÉTIER",
+   "source": "Légifrance",
+   "title": "Prépa aux concours DH et D3S : ouverture au JO",
+   "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/23/0299"
+  },
+  {
+   "day": "2026-12-23",
+   "sector": "HANDICAP",
+   "source": "Handicap.fr",
+   "title": "Serafin-PH : cinq acteurs réclament un report à 2028",
+   "url": "https://informations.handicap.fr/a-serafin-ph-pourquoi-le-medico-social-reclame-son-report-40160.php"
+  }
+ ],
+ "meaning": "Objectif global de dépenses : crédits annuels des ESMS, personnes âgées et handicapées.",
+ "word": "OGD"
+}
