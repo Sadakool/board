@@ -1,32 +1,38 @@
 {
- "at": "2026-12-30T11:34:48Z",
+ "at": "2026-12-30T13:35:04Z",
  "edge": "Aucun avantage net",
- "why": "ISW : aucun gain le 29 ; atout ukrainien en frappes à mi-portée",
- "moscow": "Selon l'ISW : imposer ses ultimatums de 2021 et la fin de l'aide à Kyiv",
- "kyiv": "Trêve prolongée (ISW), plus de défense aérienne et de sanctions",
- "forces": "Kyiv dit 350 drones et 55 missiles russes ; Moscou dit 69 drones abattus",
- "brief": "Raid russe massif sur l'énergie juste avant la trêve du Nouvel An.",
+ "why": "ISW : front figé le 29/12, mais Kyiv devance en frappes à mi-portée",
+ "moscow": "ISW : imposer ses ultimatums de 2021 et la fin de l'aide occidentale",
+ "kyiv": "Trêve durable, Europe dans les pourparlers, plus de défense aérienne",
+ "forces": "Selon Kyiv : env. 350 drones et 55 missiles russes ; soldats : pas de chiffre trouvé",
+ "brief": "Frappe russe massive sur l'énergie, juste avant la trêve du Nouvel An",
  "front": {
-  "time": "2026-12-27",
-  "title": "Avancée russe dans Svitle",
+  "time": "2026-12-27T21:28:00Z",
+  "title": "Les Russes avancent à Svitle",
   "url": "https://deepstatemap.live/#16/48.4035115/37.1245613"
  },
  "telegram": [
   {
-   "time": "2026-12-30T11:10:00Z",
-   "title": "Production nucléaire réduite après les raids",
+   "time": "2026-12-30T13:18:00Z",
+   "title": "Dit 42 missiles de croisière abattus sur 44",
    "source": "Zelensky",
-   "url": "https://t.me/V_Zelenskiy_official/22405"
+   "url": "https://t.me/V_Zelenskiy_official/22406"
   },
   {
-   "time": "2026-12-30T09:55:00Z",
-   "title": "Kyiv dit avoir neutralisé 350 cibles sur 405",
+   "time": "2026-12-30T13:16:00Z",
+   "title": "Moscou dit : 350 prisonniers rendus par camp",
+   "source": "Défense russe",
+   "url": "https://t.me/mod_russia/70401"
+  },
+  {
+   "time": "2026-12-30T13:01:00Z",
+   "title": "Kyiv dit 5 500 cibles abattues en décembre",
    "source": "Aviation ukr.",
-   "url": "https://t.me/kpszsu/108997"
+   "url": "https://t.me/kpszsu/109044"
   },
   {
    "time": "2026-12-30T09:38:00Z",
-   "title": "420 000 foyers encore sans courant, dit-il",
+   "title": "Plus de 420 000 foyers privés de courant",
    "source": "Zelensky",
    "url": "https://t.me/V_Zelenskiy_official/22398"
   },
@@ -38,53 +44,53 @@
   },
   {
    "time": "2026-12-30T05:20:00Z",
-   "title": "Kyiv : 4 blessés dans la nuit, dont une ado",
+   "title": "4 blessés à Kyiv, dont une fille de 14 ans",
    "source": "Klitschko",
    "url": "https://t.me/vitaliy_klitschko/8593"
-  },
-  {
-   "time": "2026-12-29T16:35:00Z",
-   "title": "Italie : pas d'armes avant les élections 2027",
-   "source": "DeepState",
-   "url": "https://t.me/DeepStateUA/24341"
   }
  ],
  "items": [
   {
-   "time": "2026-12-30",
-   "title": "Koursk : au moins 10 morts, selon Moscou",
-   "source": "Il Sole 24",
-   "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-russian-raids-on-kyiv-first-new-years-eve-ceasefire-one-dead-and-four-injured-AJgHzd0C"
+   "time": "2026-12-30T12:13:00Z",
+   "title": "Attaque russe massive : au moins 8 morts",
+   "source": "Guardian",
+   "url": "https://thereader.ai/news/world/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire-6b34fb0b3cb02d5f1e98a447"
   },
   {
    "time": "2026-12-30",
-   "title": "Zaporijjia occupée : 2 morts, dit Moscou",
-   "source": "Il Sole 24",
-   "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-russian-raids-on-kyiv-first-new-years-eve-ceasefire-one-dead-and-four-injured-AJgHzd0C"
+   "title": "Koursk : 10 morts à Lgov, selon le gouverneur",
+   "source": "El-Balad",
+   "url": "https://www.el-balad.com/17081358"
   },
   {
    "time": "2026-12-30",
-   "title": "Raid russe massif ; jets polonais en alerte",
+   "title": "Trêve du Nouvel An négociée par Washington",
+   "source": "Bytes Eur.",
+   "url": "https://www.byteseu.com/2616143/"
+  },
+  {
+   "time": "2026-12-30",
+   "title": "Zelensky et Macron coordonnent la diplomatie",
+   "source": "LaPresse",
+   "url": "https://fr.lapresse.it/etranger-fr/2026/12/30/ukraine-zelensky-sentretient-avec-macron-coordination-des-efforts-diplomatiques/"
+  },
+  {
+   "time": "2026-12-30",
+   "title": "La Pologne fait décoller des avions de chasse",
    "source": "Kyiv Post",
    "url": "https://kyivpost.com/post/94214"
   },
   {
-   "time": "2026-12-30",
-   "title": "Louhansk occupé : 2 morts, disent les Russes",
-   "source": "AnewZ",
-   "url": "https://anewz.tv/world/world-news/28637/six-reported-killed-in-russia-and-ukraine-before-ceasefire/news"
-  },
-  {
    "time": "2026-12-29",
-   "title": "Lavrov s'en tient aux ultimatums de 2021",
-   "source": "ISW",
+   "title": "ISW : aucun camp n'a avancé le 29 décembre",
+   "source": "Kyiv Post",
    "url": "https://www.kyivpost.com/post/94199"
   },
   {
    "time": "2026-12-29",
-   "title": "Zaporijjia : 3 morts dans des frappes russes",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+   "title": "Italie : pas d'armes avant le vote de 2027",
+   "source": "Reuters",
+   "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/"
   }
  ]
 }
