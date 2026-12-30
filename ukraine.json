@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T18:34:34Z",
- "edge": "Pas d'avantage net",
- "why": "ISW : aucun gain le 28/12 ; Moscou pousse, Kyiv contre-attaque",
- "moscow": "ISW : prendre tout l'oblast de Donetsk, obtenir la capitulation de Kyiv",
- "kyiv": "ISW : affaiblir la défense aérienne et les usines de missiles russes",
- "forces": "Kyiv dit : 130 drones russes le 29/12 en journée, 96 neutralisés. Soldats : n. c.",
- "brief": "Frappes meurtrières avant la trêve du Nouvel An ; front quasi figé.",
+ "at": "2026-12-30T05:34:38Z",
+ "edge": "Aucun net au sol",
+ "why": "ISW : nul n'a avancé le 29/12 ; Kyiv garde l'atout des frappes",
+ "moscow": "Prendre tout le Donetsk, ramener l'OTAN à ses lignes de 1997 (ISW)",
+ "kyiv": "Tenir le front, frapper la logistique russe à distance (ISW)",
+ "forces": "299 drones russes les 28-29/12 (ISW) ; 104 combats le 29/12, selon Kyiv",
+ "brief": "Frappes russes sur Kyiv avant la trêve du Nouvel An ; front figé.",
  "front": {
   "time": "2026-12-27T21:28:00Z",
   "title": "Avancée russe à Svitle",
@@ -13,90 +13,78 @@
  },
  "telegram": [
   {
-   "time": "2026-12-29T17:12:00Z",
-   "title": "Kyiv vise plus de balistique en 2027",
-   "source": "DeepStateUA",
-   "url": "https://t.me/DeepStateUA/24342"
-  },
-  {
-   "time": "2026-12-29T17:11:00Z",
-   "title": "Moscou dit avoir abattu 10 drones en journée",
+   "time": "2026-12-30T05:33:00Z",
+   "title": "Moscou dit avoir abattu 69 drones la nuit",
    "source": "Défense russe",
-   "url": "https://t.me/mod_russia/70384"
+   "url": "https://t.me/mod_russia/70391"
   },
   {
-   "time": "2026-12-29T16:43:00Z",
-   "title": "Kyiv dit avoir neutralisé 96 drones sur 130",
-   "source": "Armée air UA",
-   "url": "https://t.me/kpszsu/108679"
-  },
-  {
-   "time": "2026-12-29T14:19:00Z",
-   "title": "Roumanie : 56 M€ pour des intercepteurs",
-   "source": "Zelensky",
-   "url": "https://t.me/V_Zelenskiy_official/22394"
-  },
-  {
-   "time": "2026-12-29T13:42:00Z",
-   "title": "Kyiv : un drone tombe sur un garage auto",
+   "time": "2026-12-30T05:20:00Z",
+   "title": "Kyiv : 4 blessés, dont une fille de 14 ans",
    "source": "Klitschko",
-   "url": "https://t.me/vitaliy_klitschko/8591"
+   "url": "https://t.me/vitaliy_klitschko/8593"
   },
   {
-   "time": "2026-12-29T04:54:00Z",
-   "title": "Moscou dit avoir frappé le port de Kiliia",
+   "time": "2026-12-30T04:52:00Z",
+   "title": "Moscou dit avoir visé énergie et armement",
    "source": "Défense russe",
-   "url": "https://t.me/mod_russia/70367"
+   "url": "https://t.me/mod_russia/70390"
+  },
+  {
+   "time": "2026-12-29T19:01:00Z",
+   "title": "Kyiv s'attend à une nouvelle frappe russe",
+   "source": "Zelensky",
+   "url": "https://t.me/V_Zelenskiy_official/22396"
+  },
+  {
+   "time": "2026-12-29T17:12:00Z",
+   "title": "Kyiv : plus de missiles balistiques en 2027",
+   "source": "DeepState",
+   "url": "https://t.me/DeepStateUA/24342"
   }
  ],
  "items": [
   {
-   "time": "2026-12-29T15:53:00Z",
-   "title": "Frappes russes : 4 morts en Ukraine mardi",
-   "source": "The Journal",
-   "url": "https://www.thejournal.ie/zelenskyy-says-russia-is-planning-massive-strike-ahead-of-new-year-ceasefire-7270996-Dec2026/"
+   "time": "2026-12-30T05:00:00Z",
+   "title": "Kyiv : deux quartiers touchés, dit le maire",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4200146-klitschko-reports-rocket-strike-damage-in-two-kyiv-districts.html"
+  },
+  {
+   "time": "2026-12-29T21:58:00Z",
+   "title": "Vastes coupures de courant à Odessa",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4200119-widespread-power-cuts-hit-odesa-region-during-air-raid-alert-as-energy-workers-race-to-restore-supply.html"
+  },
+  {
+   "time": "2026-12-29T19:46:00Z",
+   "title": "Zaporijjia : foyer touché, 2 morts, 9 blessés",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4200099-search-ends-at-zaporizhzhia-student-dormitory-strike-site-with-two-dead-and-nine-injured.html"
+  },
+  {
+   "time": "2026-12-29T18:55:00Z",
+   "title": "Prêt de l'UE : 1 Md€ de plus pour l'armement",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-economy/4200088-ukraine-to-channel-1b-from-eu-loan-into-weapons-production.html"
+  },
+  {
+   "time": "2026-12-29T16:00:00Z",
+   "title": "Roumanie : 56 M€ pour des intercepteurs",
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4200000-zelensky-thanks-romania-for-56m-purl-contribution-expects-antiballistic-missiles.html"
   },
   {
    "time": "2026-12-29",
-   "title": "Zelensky : Moscou prépare environ 70 missiles",
-   "source": "Euronews",
-   "url": "https://fr.euronews.com/2026/12/29/zelensky-met-en-garde-contre-une-frappe-massive-russe-avant-la-treve-du-nouvel-an"
-  },
-  {
-   "time": "2026-12-29",
-   "title": "Italie : armes à Kyiv gelées jusqu'au vote",
+   "title": "Italie : pas d'armes avant ses élections 2027",
    "source": "Reuters",
    "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/"
   },
   {
    "time": "2026-12-29",
-   "title": "Échange de centaines de prisonniers en vue",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
-  },
-  {
-   "time": "2026-12-29",
-   "title": "Au moins 14 morts lundi, selon Suspilne",
-   "source": "Euromaidan",
-   "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/"
-  },
-  {
-   "time": "2026-12-29",
-   "title": "Région de Kyiv : plus de 21 h sans courant",
-   "source": "Kyiv Post",
-   "url": "https://kyivpost.com/post/94154"
-  },
-  {
-   "time": "2026-12-29",
-   "title": "Moscou dit : 18 civils tués en une semaine",
-   "source": "TASS",
-   "url": "https://tass.com/emergencies/2242923"
-  },
-  {
-   "time": "2026-12-28",
-   "title": "ISW : aucun camp n'a avancé le 28 décembre",
+   "title": "Lavrov maintient ses exigences sur l'OTAN",
    "source": "ISW",
-   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-28-2026"
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-29-2026"
   }
  ]
 }

@@ -1,63 +1,49 @@
 {
- "at": "2026-12-29T18:19:17Z",
+ "at": "2026-12-30T05:19:34Z",
  "items": [
   {
+   "sector": "GRAND ÂGE",
+   "title": "Ehpad : hausse des tarifs libres limitée à 2,26 %",
+   "source": "FranceEpargne",
+   "day": "2026-12-29",
+   "url": "https://www.france-epargne.fr/news/ehpad-et-aide-a-domicile-letat-releve-le-plafond-de-hausse-des-tarifs-au-1er-janvier-2027"
+  },
+  {
+   "sector": "HÔPITAL",
+   "title": "Budget Sécu 2027 : décision des Sages prévue le 30/12",
+   "source": "LaBanque.org",
+   "day": "2026-12-28",
+   "url": "https://labanque.org/actualites/budgets-conseil-constitutionnel-mercredi"
+  },
+  {
    "sector": "HANDICAP",
-   "title": "Serafin-PH confirmée au 1er janvier 2027",
-   "source": "Ministère",
+   "title": "Serafin-PH : maintien en 2027 malgré 5 appels à report",
+   "source": "Handicap.fr",
    "day": "2026-12-23",
-   "url": "https://handicap.gouv.fr/la-reforme-serafin-ph-entre-en-vigueur-au-1er-janvier-2027"
-  },
-  {
-   "sector": "GRAND ÂGE",
-   "title": "Ehpad : forfait unique et fin de l'APA votés pour 2028",
-   "source": "SanteMatin",
-   "day": "2026-12-23",
-   "url": "https://www.santematin.fr/apa-ehpad-2028-forfait-soins-autonomie-participation-residents"
-  },
-  {
-   "sector": "GRAND ÂGE",
-   "title": "Médico-social : objectif 2026 réduit de 184,6 M€",
-   "source": "SanteMatin",
-   "day": "2026-12-24",
-   "url": "https://www.santematin.fr/cnsa-objectif-depenses-autonomie-2026-baisse-184-millions"
+   "url": "https://informations.handicap.fr/a-serafin-ph-pourquoi-le-medico-social-reclame-son-report-40160.php"
   },
   {
    "sector": "MÉTIER",
-   "title": "D3S : 1 poste de chef et 2 d'adjoint au JO du 23/12",
+   "title": "D3S : 3 postes au JO, candidatures jusqu'au 13/01",
    "source": "CHFO",
    "day": "2026-12-23",
    "url": "https://www.chfo.org/2026/12/23/d3-avis-de-vacance-emplois-jo-du-23-decembre-2026/"
   },
   {
    "sector": "ENFANCE",
-   "title": "Loi protection des enfants : Unicef et Cnape critiques",
-   "source": "D. Dubasque",
-   "day": "2026-12-28",
-   "url": "https://dubasque.org/revue-de-presse-protection-de-lenfance-la-loi-est-adoptee-autant-de-rsa-que-dallocataires-lassistante-sociale-perd-le-nord"
+   "title": "Loi protection des enfants : promulgation en attente",
+   "source": "ANAMAAF",
+   "day": "2026-12-29",
+   "url": "https://www.accueillons-ensemble.org/2026/12/29/%E2%9A%96%EF%B8%8F-protection-des-enfants-la-loi-est-adoptee-les-viols-sur-mineurs-deviennent-imprescriptibles/"
   },
   {
    "sector": "HÔPITAL",
-   "title": "Élèves directeurs d'hôpital : liste d'aptitude 2027",
-   "source": "BO Santé",
-   "day": "2026-12-24",
-   "url": "https://bulletins-officiels.social.gouv.fr/arrete-du-14-decembre-2026-etablissant-la-liste-des-eleves-directeurs-et-des-eleves-directrices-dhopital-inscrits-sur-la-liste-daptitude-compter-du-1er-janvier-2027"
-  },
-  {
-   "sector": "MÉTIER",
-   "title": "Prépa aux concours DH et D3S : ouverture au JO",
-   "source": "Légifrance",
-   "day": "2026-12-23",
-   "url": "https://www.legifrance.gouv.fr/jorf/jo/2026/12/23/0299"
-  },
-  {
-   "sector": "HANDICAP",
-   "title": "Serafin-PH : cinq acteurs réclament un report à 2028",
-   "source": "Handicap.fr",
-   "day": "2026-12-23",
-   "url": "https://informations.handicap.fr/a-serafin-ph-pourquoi-le-medico-social-reclame-son-report-40160.php"
+   "title": "Cyberattaque : retour d'expérience du CH de Chaumont",
+   "source": "DPO Partage",
+   "day": "2026-12-29",
+   "url": "https://www.dpo-partage.fr/cyberattaque-etablissement-de-sante-retex-cert-sante-chaumont-chu-bordeaux/"
   }
  ],
- "word": "OGD",
- "meaning": "Objectif global de dépenses : crédits annuels des ESMS, personnes âgées et handicapées."
+ "word": "ASH",
+ "meaning": "Aide sociale à l'hébergement : aide du département pour les frais d'hébergement en Ehpad"
 }
