@@ -1,17 +1,23 @@
 {
- "at": "2026-12-30T05:34:38Z",
- "edge": "Aucun net au sol",
- "why": "ISW : nul n'a avancé le 29/12 ; Kyiv garde l'atout des frappes",
- "moscow": "Prendre tout le Donetsk, ramener l'OTAN à ses lignes de 1997 (ISW)",
- "kyiv": "Tenir le front, frapper la logistique russe à distance (ISW)",
- "forces": "299 drones russes les 28-29/12 (ISW) ; 104 combats le 29/12, selon Kyiv",
- "brief": "Frappes russes sur Kyiv avant la trêve du Nouvel An ; front figé.",
+ "at": "2026-12-30T08:34:57Z",
+ "edge": "Aucun avantage net",
+ "why": "ISW : front figé le 29 ; atout de Kyiv, les frappes à moyenne portée",
+ "moscow": "ISW : capitulation de Kyiv et recul de l'OTAN (exigences de 2021)",
+ "kyiv": "ISW : un cessez-le-feu prolongé, proposition rejetée par Lavrov",
+ "forces": "Selon Kyiv : 130 drones russes le 29, 96 neutralisés ; pertes russes : 1,71 M (cumul)",
+ "brief": "Frappes russes avant la trêve de 48 h prévue ce soir ; front figé",
  "front": {
   "time": "2026-12-27T21:28:00Z",
   "title": "Avancée russe à Svitle",
   "url": "https://deepstatemap.live/#16/48.4035115/37.1245613"
  },
  "telegram": [
+  {
+   "time": "2026-12-30T06:36:00Z",
+   "title": "Moscou dit avoir visé énergie et sites drones",
+   "source": "Défense russe",
+   "url": "https://t.me/mod_russia/70393"
+  },
   {
    "time": "2026-12-30T05:33:00Z",
    "title": "Moscou dit avoir abattu 69 drones la nuit",
@@ -25,14 +31,8 @@
    "url": "https://t.me/vitaliy_klitschko/8593"
   },
   {
-   "time": "2026-12-30T04:52:00Z",
-   "title": "Moscou dit avoir visé énergie et armement",
-   "source": "Défense russe",
-   "url": "https://t.me/mod_russia/70390"
-  },
-  {
    "time": "2026-12-29T19:01:00Z",
-   "title": "Kyiv s'attend à une nouvelle frappe russe",
+   "title": "Zelensky avertit d'une nouvelle frappe russe",
    "source": "Zelensky",
    "url": "https://t.me/V_Zelenskiy_official/22396"
   },
@@ -41,50 +41,62 @@
    "title": "Kyiv : plus de missiles balistiques en 2027",
    "source": "DeepState",
    "url": "https://t.me/DeepStateUA/24342"
+  },
+  {
+   "time": "2026-12-29T14:19:00Z",
+   "title": "Roumanie : 56 M€ pour des intercepteurs",
+   "source": "Zelensky",
+   "url": "https://t.me/V_Zelenskiy_official/22394"
   }
  ],
  "items": [
   {
-   "time": "2026-12-30T05:00:00Z",
-   "title": "Kyiv : deux quartiers touchés, dit le maire",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4200146-klitschko-reports-rocket-strike-damage-in-two-kyiv-districts.html"
+   "time": "2026-12-30",
+   "title": "Trêve de 48 h prévue ce soir à 21 h 01 GMT",
+   "source": "BytesEurope",
+   "url": "https://www.byteseu.com/2615693/"
   },
   {
-   "time": "2026-12-29T21:58:00Z",
-   "title": "Vastes coupures de courant à Odessa",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4200119-widespread-power-cuts-hit-odesa-region-during-air-raid-alert-as-energy-workers-race-to-restore-supply.html"
+   "time": "2026-12-30",
+   "title": "Boryspil : 1 mort, selon les autorités",
+   "source": "AnewZ",
+   "url": "https://anewz.tv/world/world-news/28637/russian-strikes-kill-one-and-trigger-blackouts-in-ukraine/news"
   },
   {
-   "time": "2026-12-29T19:46:00Z",
-   "title": "Zaporijjia : foyer touché, 2 morts, 9 blessés",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4200099-search-ends-at-zaporizhzhia-student-dormitory-strike-site-with-two-dead-and-nine-injured.html"
+   "time": "2026-12-30",
+   "title": "Kryvyï Rih sans courant, 223 mineurs bloqués",
+   "source": "La Sicilia",
+   "url": "https://en.lasicilia.it/news/italy-world/3101423/russian-attacks-on-ukraine-before-the-new-year-s-ceasefire-one-dead-in-kiev-and-total-blackout-with-223-miners-trapped.html"
   },
   {
-   "time": "2026-12-29T18:55:00Z",
-   "title": "Prêt de l'UE : 1 Md€ de plus pour l'armement",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-economy/4200088-ukraine-to-channel-1b-from-eu-loan-into-weapons-production.html"
+   "time": "2026-12-30",
+   "title": "Zone occupée : 2 morts, disent les prorusses",
+   "source": "La Sicilia",
+   "url": "https://en.lasicilia.it/news/italy-world/3101423/russian-attacks-on-ukraine-before-the-new-year-s-ceasefire-one-dead-in-kiev-and-total-blackout-with-223-miners-trapped.html"
   },
   {
-   "time": "2026-12-29T16:00:00Z",
-   "title": "Roumanie : 56 M€ pour des intercepteurs",
-   "source": "Ukrinform",
-   "url": "https://www.ukrinform.net/rubric-ato/4200000-zelensky-thanks-romania-for-56m-purl-contribution-expects-antiballistic-missiles.html"
+   "time": "2026-12-30",
+   "title": "Zaporijjia : 4 morts, selon la police",
+   "source": "Le Temps",
+   "url": "https://www.letemps.ch/en/world/live-war-against-ukraine-kyiv-attacked-a-few-hours-before-the-new-year-truce"
   },
   {
    "time": "2026-12-29",
-   "title": "Italie : pas d'armes avant ses élections 2027",
+   "title": "Italie : pas d'armes avant les élections 2027",
    "source": "Reuters",
    "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/"
   },
   {
    "time": "2026-12-29",
-   "title": "Lavrov maintient ses exigences sur l'OTAN",
-   "source": "ISW",
-   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-29-2026"
+   "title": "ISW : aucune avancée d'un camp le 29",
+   "source": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/94199"
+  },
+  {
+   "time": "2026-12-29",
+   "title": "ISW : Lavrov s'en tient aux exigences de 2021",
+   "source": "my.ua",
+   "url": "https://my.ua/en/news/cluster/2026-12-30-isw-russian-offensive-campaign-assessment-december-29-2026"
   }
  ]
 }
