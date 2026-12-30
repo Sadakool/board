@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T11:19:09Z",
+ "at": "2026-12-30T18:19:23Z",
  "items": [
   {
    "sector": "GRAND ÂGE",
@@ -10,10 +10,17 @@
   },
   {
    "sector": "HÔPITAL",
-   "title": "Budget Sécu 2027 : les Sages se prononcent le 30/12",
-   "source": "CNews",
+   "title": "Budget Sécu 2027 : décision des Sages prévue le 30/12",
+   "source": "Europe 1",
    "day": "2026-12-30",
-   "url": "https://www.cnews.fr/france/2026-12-30/budget-2027-apres-les-onze-recours-le-conseil-constitutionnel-se-prononce-ce"
+   "url": "https://www.europe1.fr/politique/budget-2027-le-conseil-constitutionnel-se-prononce-mercredi-apres-onze-recours-1265683"
+  },
+  {
+   "sector": "GRAND ÂGE",
+   "title": "ESMS : objectif de dépenses 2026 réduit de 184,6 M€",
+   "source": "SanteMatin",
+   "day": "2026-12-24",
+   "url": "https://www.santematin.fr/cnsa-objectif-depenses-autonomie-2026-baisse-184-millions"
   },
   {
    "sector": "HANDICAP",
@@ -40,10 +47,10 @@
    "sector": "HÔPITAL",
    "title": "Formation FPH : 32 axes prioritaires fixés pour 2027",
    "source": "ANFH",
-   "day": "2026-12-28",
+   "day": "2026-12-24",
    "url": "https://www.anfh.fr/reglementation/note-d-information-ndeg-dgossdrhdgcssd4a2026171-du-16-decembre-2026-relative-aux-orientations"
   }
  ],
- "word": "ONDAM",
- "meaning": "Objectif national de dépenses d'assurance maladie, fixé chaque année par la LFSS"
+ "word": "OGD",
+ "meaning": "Objectif global de dépenses des ESMS (âge, handicap), fixé chaque année par arrêté"
 }

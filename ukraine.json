@@ -1,11 +1,11 @@
 {
- "at": "2026-12-30T13:35:04Z",
- "edge": "Aucun avantage net",
- "why": "ISW : front figé le 29/12, mais Kyiv devance en frappes à mi-portée",
- "moscow": "ISW : imposer ses ultimatums de 2021 et la fin de l'aide occidentale",
- "kyiv": "Trêve durable, Europe dans les pourparlers, plus de défense aérienne",
- "forces": "Selon Kyiv : env. 350 drones et 55 missiles russes ; soldats : pas de chiffre trouvé",
- "brief": "Frappe russe massive sur l'énergie, juste avant la trêve du Nouvel An",
+ "at": "2026-12-30T18:34:49Z",
+ "edge": "Front figé",
+ "why": "ISW : aucun gain le 29/12 ; Kyiv garde l'avantage en frappes",
+ "moscow": "ISW : capitulation de Kyiv, fin de l'aide occidentale, recul de l'Otan",
+ "kyiv": "Obtenir une trêve longue ; frapper l'arrière russe à mi-distance",
+ "forces": "Selon Kyiv : 2 144 pertes russes en un jour ; 310 drones abattus sur 350",
+ "brief": "Frappes meurtrières des deux côtés avant la trêve du Nouvel An",
  "front": {
   "time": "2026-12-27T21:28:00Z",
   "title": "Les Russes avancent à Svitle",
@@ -13,84 +13,84 @@
  },
  "telegram": [
   {
-   "time": "2026-12-30T13:18:00Z",
-   "title": "Dit 42 missiles de croisière abattus sur 44",
+   "time": "2026-12-30T17:08:00Z",
+   "title": "Zelensky : blackout au nord, à l'est, centre",
    "source": "Zelensky",
-   "url": "https://t.me/V_Zelenskiy_official/22406"
+   "url": "https://t.me/V_Zelenskiy_official/22449"
   },
   {
-   "time": "2026-12-30T13:16:00Z",
-   "title": "Moscou dit : 350 prisonniers rendus par camp",
+   "time": "2026-12-30T14:43:00Z",
+   "title": "Échange : 350 prisonniers rendus à Kyiv",
+   "source": "DeepState",
+   "url": "https://t.me/DeepStateUA/24346"
+  },
+  {
+   "time": "2026-12-30T14:03:00Z",
+   "title": "Moscou dit avoir frappé 2 centrales hydro",
    "source": "Défense russe",
-   "url": "https://t.me/mod_russia/70401"
+   "url": "https://t.me/mod_russia/70403"
   },
   {
-   "time": "2026-12-30T13:01:00Z",
-   "title": "Kyiv dit 5 500 cibles abattues en décembre",
-   "source": "Aviation ukr.",
-   "url": "https://t.me/kpszsu/109044"
+   "time": "2026-12-30T13:46:00Z",
+   "title": "Kyiv : explosion et feu dans des bureaux",
+   "source": "Klitschko",
+   "url": "https://t.me/vitaliy_klitschko/8595"
   },
   {
-   "time": "2026-12-30T09:38:00Z",
-   "title": "Plus de 420 000 foyers privés de courant",
-   "source": "Zelensky",
-   "url": "https://t.me/V_Zelenskiy_official/22398"
+   "time": "2026-12-30T09:55:00Z",
+   "title": "Kyiv dit avoir abattu 40 missiles sur 55",
+   "source": "Armée air UA",
+   "url": "https://t.me/kpszsu/108997"
   },
   {
    "time": "2026-12-30T08:54:00Z",
-   "title": "Moscou dit tenir Revolioutsionnoïe (Kharkiv)",
+   "title": "Moscou dit tenir Revolioutsiïne (Kharkiv)",
    "source": "Défense russe",
    "url": "https://t.me/mod_russia/70396"
-  },
-  {
-   "time": "2026-12-30T05:20:00Z",
-   "title": "4 blessés à Kyiv, dont une fille de 14 ans",
-   "source": "Klitschko",
-   "url": "https://t.me/vitaliy_klitschko/8593"
   }
  ],
  "items": [
   {
-   "time": "2026-12-30T12:13:00Z",
-   "title": "Attaque russe massive : au moins 8 morts",
-   "source": "Guardian",
-   "url": "https://thereader.ai/news/world/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire-6b34fb0b3cb02d5f1e98a447"
+   "time": "2026-12-30T16:50:04Z",
+   "title": "FT : Moscou ne veut ni UE ni Otan à la table",
+   "source": "UNN",
+   "url": "https://unn.ua/en/news/why-europe-is-still-not-at-the-table-in-peace-talks-on-ukraine-ft-names-the-reasons"
   },
   {
    "time": "2026-12-30",
-   "title": "Koursk : 10 morts à Lgov, selon le gouverneur",
-   "source": "El-Balad",
-   "url": "https://www.el-balad.com/17081358"
+   "title": "Au moins 8 civils tués, selon Kyiv",
+   "source": "CNN",
+   "url": "https://kvia.com/news/us-world/cnn-world/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/"
   },
   {
    "time": "2026-12-30",
-   "title": "Trêve du Nouvel An négociée par Washington",
-   "source": "Bytes Eur.",
-   "url": "https://www.byteseu.com/2616143/"
+   "title": "Lgov (Koursk) : 15 morts, disent les Russes",
+   "source": "MoscowTimes",
+   "url": "https://ukrainetoday.org/at-least-15-killed-in-ukrainian-strike-on-kursk-region/"
   },
   {
    "time": "2026-12-30",
-   "title": "Zelensky et Macron coordonnent la diplomatie",
-   "source": "LaPresse",
-   "url": "https://fr.lapresse.it/etranger-fr/2026/12/30/ukraine-zelensky-sentretient-avec-macron-coordination-des-efforts-diplomatiques/"
+   "title": "Trump dit que Poutine voudrait la paix",
+   "source": "CNN",
+   "url": "https://kvia.com/news/us-world/cnn-world/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/"
   },
   {
    "time": "2026-12-30",
-   "title": "La Pologne fait décoller des avions de chasse",
-   "source": "Kyiv Post",
-   "url": "https://kyivpost.com/post/94214"
+   "title": "L'énergie visée à la veille de la trêve",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
+  },
+  {
+   "time": "2026-12-30",
+   "title": "Kryvyï Rih : 200 mineurs bloqués, évacués",
+   "source": "Dem. Now",
+   "url": "https://www.democracynow.org/2026/12/30/headlines/civilians_die_as_russia_and_ukraine_trade_attacks_ahead_of_new_years_truce"
   },
   {
    "time": "2026-12-29",
-   "title": "ISW : aucun camp n'a avancé le 29 décembre",
-   "source": "Kyiv Post",
-   "url": "https://www.kyivpost.com/post/94199"
-  },
-  {
-   "time": "2026-12-29",
-   "title": "Italie : pas d'armes avant le vote de 2027",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/"
+   "title": "Lavrov lie la paix aux exigences de 2021",
+   "source": "ISW",
+   "url": "https://my.ua/en/news/cluster/2026-12-30-isw-russian-offensive-campaign-assessment-december-29-2026"
   }
  ]
 }
