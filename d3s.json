@@ -1,23 +1,23 @@
 {
- "at": "2026-12-30T05:19:34Z",
+ "at": "2026-12-30T11:19:09Z",
  "items": [
   {
    "sector": "GRAND ÂGE",
-   "title": "Ehpad : hausse des tarifs libres limitée à 2,26 %",
-   "source": "FranceEpargne",
+   "title": "Ehpad : hausse des tarifs libres plafonnée à 2,26 %",
+   "source": "Éco Matin",
    "day": "2026-12-29",
-   "url": "https://www.france-epargne.fr/news/ehpad-et-aide-a-domicile-letat-releve-le-plafond-de-hausse-des-tarifs-au-1er-janvier-2027"
+   "url": "https://www.economiematin.fr/ehpad-aide-domicile-plafonds-tarifs-2027"
   },
   {
    "sector": "HÔPITAL",
-   "title": "Budget Sécu 2027 : décision des Sages prévue le 30/12",
-   "source": "LaBanque.org",
-   "day": "2026-12-28",
-   "url": "https://labanque.org/actualites/budgets-conseil-constitutionnel-mercredi"
+   "title": "Budget Sécu 2027 : les Sages se prononcent le 30/12",
+   "source": "CNews",
+   "day": "2026-12-30",
+   "url": "https://www.cnews.fr/france/2026-12-30/budget-2027-apres-les-onze-recours-le-conseil-constitutionnel-se-prononce-ce"
   },
   {
    "sector": "HANDICAP",
-   "title": "Serafin-PH : maintien en 2027 malgré 5 appels à report",
+   "title": "Serafin-PH : départ maintenu en 2027, report réclamé",
    "source": "Handicap.fr",
    "day": "2026-12-23",
    "url": "https://informations.handicap.fr/a-serafin-ph-pourquoi-le-medico-social-reclame-son-report-40160.php"
@@ -31,19 +31,19 @@
   },
   {
    "sector": "ENFANCE",
-   "title": "Loi protection des enfants : promulgation en attente",
+   "title": "Protection des enfants : les Sages saisis le 28/12",
    "source": "ANAMAAF",
    "day": "2026-12-29",
    "url": "https://www.accueillons-ensemble.org/2026/12/29/%E2%9A%96%EF%B8%8F-protection-des-enfants-la-loi-est-adoptee-les-viols-sur-mineurs-deviennent-imprescriptibles/"
   },
   {
    "sector": "HÔPITAL",
-   "title": "Cyberattaque : retour d'expérience du CH de Chaumont",
-   "source": "DPO Partage",
-   "day": "2026-12-29",
-   "url": "https://www.dpo-partage.fr/cyberattaque-etablissement-de-sante-retex-cert-sante-chaumont-chu-bordeaux/"
+   "title": "Formation FPH : 32 axes prioritaires fixés pour 2027",
+   "source": "ANFH",
+   "day": "2026-12-28",
+   "url": "https://www.anfh.fr/reglementation/note-d-information-ndeg-dgossdrhdgcssd4a2026171-du-16-decembre-2026-relative-aux-orientations"
   }
  ],
- "word": "ASH",
- "meaning": "Aide sociale à l'hébergement : aide du département pour les frais d'hébergement en Ehpad"
+ "word": "ONDAM",
+ "meaning": "Objectif national de dépenses d'assurance maladie, fixé chaque année par la LFSS"
 }

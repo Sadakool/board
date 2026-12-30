@@ -1,102 +1,90 @@
 {
- "at": "2026-12-30T08:34:57Z",
+ "at": "2026-12-30T11:34:48Z",
  "edge": "Aucun avantage net",
- "why": "ISW : front figé le 29 ; atout de Kyiv, les frappes à moyenne portée",
- "moscow": "ISW : capitulation de Kyiv et recul de l'OTAN (exigences de 2021)",
- "kyiv": "ISW : un cessez-le-feu prolongé, proposition rejetée par Lavrov",
- "forces": "Selon Kyiv : 130 drones russes le 29, 96 neutralisés ; pertes russes : 1,71 M (cumul)",
- "brief": "Frappes russes avant la trêve de 48 h prévue ce soir ; front figé",
+ "why": "ISW : aucun gain le 29 ; atout ukrainien en frappes à mi-portée",
+ "moscow": "Selon l'ISW : imposer ses ultimatums de 2021 et la fin de l'aide à Kyiv",
+ "kyiv": "Trêve prolongée (ISW), plus de défense aérienne et de sanctions",
+ "forces": "Kyiv dit 350 drones et 55 missiles russes ; Moscou dit 69 drones abattus",
+ "brief": "Raid russe massif sur l'énergie juste avant la trêve du Nouvel An.",
  "front": {
-  "time": "2026-12-27T21:28:00Z",
-  "title": "Avancée russe à Svitle",
+  "time": "2026-12-27",
+  "title": "Avancée russe dans Svitle",
   "url": "https://deepstatemap.live/#16/48.4035115/37.1245613"
  },
  "telegram": [
   {
-   "time": "2026-12-30T06:36:00Z",
-   "title": "Moscou dit avoir visé énergie et sites drones",
-   "source": "Défense russe",
-   "url": "https://t.me/mod_russia/70393"
+   "time": "2026-12-30T11:10:00Z",
+   "title": "Production nucléaire réduite après les raids",
+   "source": "Zelensky",
+   "url": "https://t.me/V_Zelenskiy_official/22405"
   },
   {
-   "time": "2026-12-30T05:33:00Z",
-   "title": "Moscou dit avoir abattu 69 drones la nuit",
+   "time": "2026-12-30T09:55:00Z",
+   "title": "Kyiv dit avoir neutralisé 350 cibles sur 405",
+   "source": "Aviation ukr.",
+   "url": "https://t.me/kpszsu/108997"
+  },
+  {
+   "time": "2026-12-30T09:38:00Z",
+   "title": "420 000 foyers encore sans courant, dit-il",
+   "source": "Zelensky",
+   "url": "https://t.me/V_Zelenskiy_official/22398"
+  },
+  {
+   "time": "2026-12-30T08:54:00Z",
+   "title": "Moscou dit tenir Revolioutsionnoïe (Kharkiv)",
    "source": "Défense russe",
-   "url": "https://t.me/mod_russia/70391"
+   "url": "https://t.me/mod_russia/70396"
   },
   {
    "time": "2026-12-30T05:20:00Z",
-   "title": "Kyiv : 4 blessés, dont une fille de 14 ans",
+   "title": "Kyiv : 4 blessés dans la nuit, dont une ado",
    "source": "Klitschko",
    "url": "https://t.me/vitaliy_klitschko/8593"
   },
   {
-   "time": "2026-12-29T19:01:00Z",
-   "title": "Zelensky avertit d'une nouvelle frappe russe",
-   "source": "Zelensky",
-   "url": "https://t.me/V_Zelenskiy_official/22396"
-  },
-  {
-   "time": "2026-12-29T17:12:00Z",
-   "title": "Kyiv : plus de missiles balistiques en 2027",
+   "time": "2026-12-29T16:35:00Z",
+   "title": "Italie : pas d'armes avant les élections 2027",
    "source": "DeepState",
-   "url": "https://t.me/DeepStateUA/24342"
-  },
-  {
-   "time": "2026-12-29T14:19:00Z",
-   "title": "Roumanie : 56 M€ pour des intercepteurs",
-   "source": "Zelensky",
-   "url": "https://t.me/V_Zelenskiy_official/22394"
+   "url": "https://t.me/DeepStateUA/24341"
   }
  ],
  "items": [
   {
    "time": "2026-12-30",
-   "title": "Trêve de 48 h prévue ce soir à 21 h 01 GMT",
-   "source": "BytesEurope",
-   "url": "https://www.byteseu.com/2615693/"
+   "title": "Koursk : au moins 10 morts, selon Moscou",
+   "source": "Il Sole 24",
+   "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-russian-raids-on-kyiv-first-new-years-eve-ceasefire-one-dead-and-four-injured-AJgHzd0C"
   },
   {
    "time": "2026-12-30",
-   "title": "Boryspil : 1 mort, selon les autorités",
-   "source": "AnewZ",
-   "url": "https://anewz.tv/world/world-news/28637/russian-strikes-kill-one-and-trigger-blackouts-in-ukraine/news"
+   "title": "Zaporijjia occupée : 2 morts, dit Moscou",
+   "source": "Il Sole 24",
+   "url": "https://en.ilsole24ore.com/art/ukraine-war-latest-news-russian-raids-on-kyiv-first-new-years-eve-ceasefire-one-dead-and-four-injured-AJgHzd0C"
   },
   {
    "time": "2026-12-30",
-   "title": "Kryvyï Rih sans courant, 223 mineurs bloqués",
-   "source": "La Sicilia",
-   "url": "https://en.lasicilia.it/news/italy-world/3101423/russian-attacks-on-ukraine-before-the-new-year-s-ceasefire-one-dead-in-kiev-and-total-blackout-with-223-miners-trapped.html"
-  },
-  {
-   "time": "2026-12-30",
-   "title": "Zone occupée : 2 morts, disent les prorusses",
-   "source": "La Sicilia",
-   "url": "https://en.lasicilia.it/news/italy-world/3101423/russian-attacks-on-ukraine-before-the-new-year-s-ceasefire-one-dead-in-kiev-and-total-blackout-with-223-miners-trapped.html"
-  },
-  {
-   "time": "2026-12-30",
-   "title": "Zaporijjia : 4 morts, selon la police",
-   "source": "Le Temps",
-   "url": "https://www.letemps.ch/en/world/live-war-against-ukraine-kyiv-attacked-a-few-hours-before-the-new-year-truce"
-  },
-  {
-   "time": "2026-12-29",
-   "title": "Italie : pas d'armes avant les élections 2027",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/"
-  },
-  {
-   "time": "2026-12-29",
-   "title": "ISW : aucune avancée d'un camp le 29",
+   "title": "Raid russe massif ; jets polonais en alerte",
    "source": "Kyiv Post",
+   "url": "https://kyivpost.com/post/94214"
+  },
+  {
+   "time": "2026-12-30",
+   "title": "Louhansk occupé : 2 morts, disent les Russes",
+   "source": "AnewZ",
+   "url": "https://anewz.tv/world/world-news/28637/six-reported-killed-in-russia-and-ukraine-before-ceasefire/news"
+  },
+  {
+   "time": "2026-12-29",
+   "title": "Lavrov s'en tient aux ultimatums de 2021",
+   "source": "ISW",
    "url": "https://www.kyivpost.com/post/94199"
   },
   {
    "time": "2026-12-29",
-   "title": "ISW : Lavrov s'en tient aux exigences de 2021",
-   "source": "my.ua",
-   "url": "https://my.ua/en/news/cluster/2026-12-30-isw-russian-offensive-campaign-assessment-december-29-2026"
+   "title": "Zaporijjia : 3 morts dans des frappes russes",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
   }
  ]
 }
