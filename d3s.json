@@ -1,12 +1,12 @@
 {
- "at": "2026-12-31T05:19:22Z",
+ "at": "2026-12-31T11:19:15Z",
  "items": [
   {
    "sector": "HÔPITAL",
-   "title": "Budget Sécu 2027 validé, « taxe lapin » censurée",
-   "source": "LCP",
-   "day": "2026-12-30",
-   "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
+   "title": "LFSS 2027 : la loi est publiée au Journal officiel",
+   "source": "Légifrance",
+   "day": "2026-12-31",
+   "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939"
   },
   {
    "sector": "GRAND ÂGE",
@@ -16,18 +16,18 @@
    "url": "https://www.economiematin.fr/ehpad-aide-domicile-plafonds-tarifs-2027"
   },
   {
-   "sector": "GRAND ÂGE",
-   "title": "Ehpad : un forfait remplacera l'APA en 2028",
-   "source": "Autr. Senior",
-   "day": "2026-12-26",
-   "url": "https://www.autrementsenior.fr/actualites/fin-apa-ehpad-2028-apa-domicile"
+   "sector": "HÔPITAL",
+   "title": "Mutuelle des hospitaliers : part de 50 % dès 2028",
+   "source": "Kohen Avocats",
+   "day": "2026-12-31",
+   "url": "https://kohenavocats.com/mutuelle-fonction-publique-hospitaliere-non-remboursee-hopital-2027-reclamer-participation-contester-refus/"
   },
   {
-   "sector": "GRAND ÂGE",
-   "title": "ESMS : objectif de dépenses 2026 réduit de 184,6 M€",
-   "source": "SanteMatin",
-   "day": "2026-12-24",
-   "url": "https://www.santematin.fr/cnsa-objectif-depenses-autonomie-2026-baisse-184-millions"
+   "sector": "MÉTIER",
+   "title": "Direction d'Ehpad : le financement en débat au Sénat",
+   "source": "PolitiqueMat.",
+   "day": "2026-12-27",
+   "url": "https://www.politiquematin.fr/ehpad-financement-direction-senat-santoni-11378"
   },
   {
    "sector": "HANDICAP",
@@ -44,13 +44,20 @@
    "url": "https://www.accueillons-ensemble.org/2026/12/29/%E2%9A%96%EF%B8%8F-protection-des-enfants-la-loi-est-adoptee-les-viols-sur-mineurs-deviennent-imprescriptibles/"
   },
   {
-   "sector": "MÉTIER",
-   "title": "Élèves DH : liste d'aptitude au 1er janvier 2027",
-   "source": "BO Santé",
-   "day": "2026-12-24",
-   "url": "https://bulletins-officiels.social.gouv.fr/arrete-du-14-decembre-2026-etablissant-la-liste-des-eleves-directeurs-et-des-eleves-directrices-dhopital-inscrits-sur-la-liste-daptitude-compter-du-1er-janvier-2027"
+   "sector": "GRAND ÂGE",
+   "title": "Ehpad : un forfait remplacera l'APA en 2028",
+   "source": "Autr. Senior",
+   "day": "2026-12-26",
+   "url": "https://www.autrementsenior.fr/actualites/fin-apa-ehpad-2028-apa-domicile"
+  },
+  {
+   "sector": "HÔPITAL",
+   "title": "Hôpital : 500 M€ transférés aux complémentaires",
+   "source": "News Assur.",
+   "day": "2026-12-30",
+   "url": "https://www.newsassurancespro.com/lfss-2027-les-transferts-hospitaliers-prevus-des-le-1er-fevrier/01691691413"
   }
  ],
- "word": "ONDAM",
- "meaning": "Objectif national de dépenses d'assurance maladie, voté chaque année dans la LFSS"
+ "word": "PSC",
+ "meaning": "Protection sociale complémentaire : couverture santé et prévoyance en plus de la Sécu"
 }
