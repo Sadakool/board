@@ -1,22 +1,34 @@
 {
- "at": "2026-12-31T13:34:51Z",
+ "at": "2026-12-31T18:34:37Z",
  "edge": "Plutôt Kyiv (ISW)",
  "why": "Gains russes marginaux en 2026, revers majeurs, selon l'ISW",
- "moscow": "Donetsk, Zaporijjia et Kherson ; user les civils par les frappes (ISW)",
+ "moscow": "Faire capituler Kyiv en frappant les civils ; prendre Donetsk (ISW)",
  "kyiv": "Libérer la région de Kharkiv, couper la logistique vers la Crimée",
- "forces": "Pertes/jour : 1 933 russes (dit Kyiv), ~1 090 ukr. (dit Moscou). 350 drones russes",
- "brief": "Trêve jusqu'au 1er janvier ; chaque camp dit que l'autre la viole",
+ "forces": "Pertes russes 2026 : près de 500 000 (ISW). 31/12 : 554 attaques de drones, dit Kyiv",
+ "brief": "Trêve fragile jusqu'au 1er janvier ; un enfant tué à Kharkiv",
  "front": {
-  "time": "2026-12-31T00:30:00Z",
-  "title": "Avancée russe près de Bilytske",
-  "url": "https://deepstatemap.live/#15/48.4219390/37.1682497"
+  "time": "2026-12-31T15:47:00Z",
+  "title": "Kyiv reprend Vodiané, Anyskyné",
+  "url": "https://deepstatemap.live/#13/50.1853624/37.5152206"
  },
  "telegram": [
   {
-   "time": "2026-12-31T12:52:00Z",
-   "title": "Zelensky-Tusk : projet antimissile Freyja",
+   "time": "2026-12-31T17:16:00Z",
+   "title": "Groupe russe encerclé près d'Oustynivka",
+   "source": "DeepState",
+   "url": "https://t.me/DeepStateUA/24357"
+  },
+  {
+   "time": "2026-12-31T16:35:00Z",
+   "title": "Zelensky : 23e paquet de sanctions en cours",
    "source": "Zelensky",
-   "url": "https://t.me/V_Zelenskiy_official/22503"
+   "url": "https://t.me/V_Zelenskiy_official/22507"
+  },
+  {
+   "time": "2026-12-31T14:58:00Z",
+   "title": "Zelensky-Suède : des Gripen pour Kyiv",
+   "source": "Zelensky",
+   "url": "https://t.me/V_Zelenskiy_official/22505"
   },
   {
    "time": "2026-12-31T12:04:00Z",
@@ -25,42 +37,42 @@
    "url": "https://t.me/kpszsu/109108"
   },
   {
-   "time": "2026-12-31T09:53:00Z",
-   "title": "Moscou dit : 350 captifs rendus par camp",
-   "source": "Armée russe",
-   "url": "https://t.me/mod_russia/70444"
-  },
-  {
-   "time": "2026-12-31T09:41:00Z",
-   "title": "Moscou dit avoir frappé 2 cargos vers Odessa",
-   "source": "Armée russe",
-   "url": "https://t.me/mod_russia/70443"
+   "time": "2026-12-31T11:21:00Z",
+   "title": "Kyiv dit : 350 captifs rentrés ce 31",
+   "source": "Air ukrainien",
+   "url": "https://t.me/kpszsu/109107"
   },
   {
    "time": "2026-12-31T09:40:00Z",
    "title": "Moscou dit : 420 violations de la trêve",
    "source": "Armée russe",
    "url": "https://t.me/mod_russia/70441"
-  },
-  {
-   "time": "2026-12-30T14:43:00Z",
-   "title": "Selon Kyiv, autre échange vers le 7 janvier",
-   "source": "DeepState",
-   "url": "https://t.me/DeepStateUA/24346"
   }
  ],
  "items": [
   {
-   "time": "2026-12-31T09:06:00Z",
-   "title": "Au moins 2 morts et 37 blessés, selon Kyiv",
-   "source": "Kyiv Indep.",
-   "url": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/"
+   "time": "2026-12-31",
+   "title": "Drone à Kharkiv : un enfant tué, dit le maire",
+   "source": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/94297"
+  },
+  {
+   "time": "2026-12-31",
+   "title": "Kyiv dit : 674 violations russes de la trêve",
+   "source": "Euromaidan",
+   "url": "https://euromaidanpress.com/2026/12/31/russian-drone-kills-child-in-kharkiv-on-first-full-day-of-new-year-truce-mayor-says-hours-before-the-pause-russian-shelling-left-a-newborn-in-critical-condition-in-kherson/"
   },
   {
    "time": "2026-12-31",
    "title": "Merz : aider Kyiv sert l'intérêt allemand",
    "source": "Kyiv Post",
    "url": "https://kyivpost.com/post/94267"
+  },
+  {
+   "time": "2026-12-31",
+   "title": "Drapaty : plus de terres reprises en 2026",
+   "source": "Kyiv Post",
+   "url": "https://kyivpost.com/post/94278"
   },
   {
    "time": "2026-12-30",
@@ -73,18 +85,6 @@
    "title": "62 missiles et 350 drones russes avant trêve",
    "source": "ISW",
    "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-30-2026/"
-  },
-  {
-   "time": "2026-12-30",
-   "title": "Lgov (Koursk) : 10 morts, dit Moscou",
-   "source": "Korea Times",
-   "url": "https://www.koreatimes.co.kr/world/20261230/russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce"
-  },
-  {
-   "time": "2026-12-30",
-   "title": "FT : l'Europe reste hors des pourparlers",
-   "source": "UNN",
-   "url": "https://unn.ua/en/news/why-europe-is-still-not-at-the-table-in-peace-talks-on-ukraine-ft-names-the-reasons"
   }
  ]
 }
