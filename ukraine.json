@@ -1,17 +1,35 @@
 {
- "at": "2026-12-31T11:34:44Z",
+ "at": "2026-12-31T13:34:51Z",
  "edge": "Plutôt Kyiv (ISW)",
  "why": "Gains russes marginaux en 2026, revers majeurs, selon l'ISW",
  "moscow": "Donetsk, Zaporijjia et Kherson ; user les civils par les frappes (ISW)",
  "kyiv": "Libérer la région de Kharkiv, couper la logistique vers la Crimée",
  "forces": "Pertes/jour : 1 933 russes (dit Kyiv), ~1 090 ukr. (dit Moscou). 350 drones russes",
- "brief": "Trêve du Nouvel An en cours ; chaque camp accuse l'autre de violations",
+ "brief": "Trêve jusqu'au 1er janvier ; chaque camp dit que l'autre la viole",
  "front": {
   "time": "2026-12-31T00:30:00Z",
   "title": "Avancée russe près de Bilytske",
   "url": "https://deepstatemap.live/#15/48.4219390/37.1682497"
  },
  "telegram": [
+  {
+   "time": "2026-12-31T12:52:00Z",
+   "title": "Zelensky-Tusk : projet antimissile Freyja",
+   "source": "Zelensky",
+   "url": "https://t.me/V_Zelenskiy_official/22503"
+  },
+  {
+   "time": "2026-12-31T12:04:00Z",
+   "title": "Kyiv dit : 102 000 cibles abattues en 2026",
+   "source": "Air ukrainien",
+   "url": "https://t.me/kpszsu/109108"
+  },
+  {
+   "time": "2026-12-31T09:53:00Z",
+   "title": "Moscou dit : 350 captifs rendus par camp",
+   "source": "Armée russe",
+   "url": "https://t.me/mod_russia/70444"
+  },
   {
    "time": "2026-12-31T09:41:00Z",
    "title": "Moscou dit avoir frappé 2 cargos vers Odessa",
@@ -25,37 +43,13 @@
    "url": "https://t.me/mod_russia/70441"
   },
   {
-   "time": "2026-12-31T08:46:00Z",
-   "title": "Aide d'hiver : 8,7 Md de hryvnias, dit Kyiv",
-   "source": "Zelensky",
-   "url": "https://t.me/V_Zelenskiy_official/22452"
-  },
-  {
-   "time": "2026-12-30T17:08:00Z",
-   "title": "Kyiv dit : black-out au nord, centre et est",
-   "source": "Zelensky",
-   "url": "https://t.me/V_Zelenskiy_official/22449"
-  },
-  {
    "time": "2026-12-30T14:43:00Z",
    "title": "Selon Kyiv, autre échange vers le 7 janvier",
    "source": "DeepState",
    "url": "https://t.me/DeepStateUA/24346"
-  },
-  {
-   "time": "2026-12-30T13:46:00Z",
-   "title": "Kyiv : explosion et feu dans des bureaux",
-   "source": "Klitschko",
-   "url": "https://t.me/vitaliy_klitschko/8595"
   }
  ],
  "items": [
-  {
-   "time": "2026-12-31T10:27:00Z",
-   "title": "350 prisonniers ukrainiens de plus libérés",
-   "source": "Kyiv Indep.",
-   "url": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/"
-  },
   {
    "time": "2026-12-31T09:06:00Z",
    "title": "Au moins 2 morts et 37 blessés, selon Kyiv",
@@ -63,28 +57,28 @@
    "url": "https://kyivindependent.com/russian-attacks-kill-at-least-2-injure-37-across-ukraine-as-us-monitored-new-years-ceasefire-begins/"
   },
   {
-   "time": "2026-12-31T05:46:00Z",
-   "title": "2e trêve des fêtes, suivie par Washington",
-   "source": "Kyiv Indep.",
-   "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/"
-  },
-  {
    "time": "2026-12-31",
-   "title": "Région de Koursk : 21 morts, dit Moscou",
-   "source": "MoscowTimes",
-   "url": "https://www.byteseu.com/2618237/"
+   "title": "Merz : aider Kyiv sert l'intérêt allemand",
+   "source": "Kyiv Post",
+   "url": "https://kyivpost.com/post/94267"
   },
   {
-   "time": "2026-12-30T20:26:00Z",
+   "time": "2026-12-30",
    "title": "Pourparlers possibles en janvier, dit Moscou",
-   "source": "Al Jazeera",
-   "url": "https://www.yahoo.com/news/world/articles/ukraine-peace-talks-possible-january-202615883.html"
+   "source": "Bloomberg",
+   "url": "https://www.spokesman.com/stories/2026/dec/30/russia-touts-new-peace-talks-with-ukraine-after-tr/"
   },
   {
    "time": "2026-12-30",
    "title": "62 missiles et 350 drones russes avant trêve",
    "source": "ISW",
    "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-30-2026/"
+  },
+  {
+   "time": "2026-12-30",
+   "title": "Lgov (Koursk) : 10 morts, dit Moscou",
+   "source": "Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261230/russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce"
   },
   {
    "time": "2026-12-30",
