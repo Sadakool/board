@@ -1,6 +1,13 @@
 {
- "at": "2026-12-30T18:19:23Z",
+ "at": "2026-12-31T05:19:22Z",
  "items": [
+  {
+   "sector": "HÔPITAL",
+   "title": "Budget Sécu 2027 validé, « taxe lapin » censurée",
+   "source": "LCP",
+   "day": "2026-12-30",
+   "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
+  },
   {
    "sector": "GRAND ÂGE",
    "title": "Ehpad : hausse des tarifs libres plafonnée à 2,26 %",
@@ -9,11 +16,11 @@
    "url": "https://www.economiematin.fr/ehpad-aide-domicile-plafonds-tarifs-2027"
   },
   {
-   "sector": "HÔPITAL",
-   "title": "Budget Sécu 2027 : décision des Sages prévue le 30/12",
-   "source": "Europe 1",
-   "day": "2026-12-30",
-   "url": "https://www.europe1.fr/politique/budget-2027-le-conseil-constitutionnel-se-prononce-mercredi-apres-onze-recours-1265683"
+   "sector": "GRAND ÂGE",
+   "title": "Ehpad : un forfait remplacera l'APA en 2028",
+   "source": "Autr. Senior",
+   "day": "2026-12-26",
+   "url": "https://www.autrementsenior.fr/actualites/fin-apa-ehpad-2028-apa-domicile"
   },
   {
    "sector": "GRAND ÂGE",
@@ -24,33 +31,26 @@
   },
   {
    "sector": "HANDICAP",
-   "title": "Serafin-PH : départ maintenu en 2027, report réclamé",
-   "source": "Handicap.fr",
-   "day": "2026-12-23",
-   "url": "https://informations.handicap.fr/a-serafin-ph-pourquoi-le-medico-social-reclame-son-report-40160.php"
-  },
-  {
-   "sector": "MÉTIER",
-   "title": "D3S : 3 postes au JO, candidatures jusqu'au 13/01",
-   "source": "CHFO",
-   "day": "2026-12-23",
-   "url": "https://www.chfo.org/2026/12/23/d3-avis-de-vacance-emplois-jo-du-23-decembre-2026/"
+   "title": "Serafin-PH : le secteur réclame un report à 2028",
+   "source": "Floteuil",
+   "day": "2026-12-24",
+   "url": "https://floteuil.com/2026/12/24/reforme-serafin-ph-pourquoi-le-secteur-medico-social-reclame-son-report-a-2028/"
   },
   {
    "sector": "ENFANCE",
-   "title": "Protection des enfants : les Sages saisis le 28/12",
+   "title": "Protection des enfants : loi votée, Sages saisis",
    "source": "ANAMAAF",
    "day": "2026-12-29",
    "url": "https://www.accueillons-ensemble.org/2026/12/29/%E2%9A%96%EF%B8%8F-protection-des-enfants-la-loi-est-adoptee-les-viols-sur-mineurs-deviennent-imprescriptibles/"
   },
   {
-   "sector": "HÔPITAL",
-   "title": "Formation FPH : 32 axes prioritaires fixés pour 2027",
-   "source": "ANFH",
+   "sector": "MÉTIER",
+   "title": "Élèves DH : liste d'aptitude au 1er janvier 2027",
+   "source": "BO Santé",
    "day": "2026-12-24",
-   "url": "https://www.anfh.fr/reglementation/note-d-information-ndeg-dgossdrhdgcssd4a2026171-du-16-decembre-2026-relative-aux-orientations"
+   "url": "https://bulletins-officiels.social.gouv.fr/arrete-du-14-decembre-2026-etablissant-la-liste-des-eleves-directeurs-et-des-eleves-directrices-dhopital-inscrits-sur-la-liste-daptitude-compter-du-1er-janvier-2027"
   }
  ],
- "word": "OGD",
- "meaning": "Objectif global de dépenses des ESMS (âge, handicap), fixé chaque année par arrêté"
+ "word": "ONDAM",
+ "meaning": "Objectif national de dépenses d'assurance maladie, voté chaque année dans la LFSS"
 }

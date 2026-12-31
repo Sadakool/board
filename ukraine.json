@@ -1,17 +1,35 @@
 {
- "at": "2026-12-30T18:34:49Z",
- "edge": "Front figé",
- "why": "ISW : aucun gain le 29/12 ; Kyiv garde l'avantage en frappes",
- "moscow": "ISW : capitulation de Kyiv, fin de l'aide occidentale, recul de l'Otan",
- "kyiv": "Obtenir une trêve longue ; frapper l'arrière russe à mi-distance",
- "forces": "Selon Kyiv : 2 144 pertes russes en un jour ; 310 drones abattus sur 350",
- "brief": "Frappes meurtrières des deux côtés avant la trêve du Nouvel An",
+ "at": "2026-12-31T05:34:36Z",
+ "edge": "Kyiv avance un peu",
+ "why": "ISW : gains à Kharkiv et Sloviansk ; Moscou a peu gagné en 2026",
+ "moscow": "ISW : épuiser les civils par les frappes pour faire capituler Kyiv",
+ "kyiv": "Prolonger la trêve ; reprendre toute la région de Kharkiv",
+ "forces": "ISW : près de 500 000 pertes russes en 2026. Kyiv dit abattre 310 drones sur 350",
+ "brief": "Trêve de 48 h depuis le 30/12 au soir, après des frappes meurtrières",
  "front": {
-  "time": "2026-12-27T21:28:00Z",
-  "title": "Les Russes avancent à Svitle",
-  "url": "https://deepstatemap.live/#16/48.4035115/37.1245613"
+  "time": "2026-12-31T00:30:00Z",
+  "title": "Avancée russe près de Bilytske",
+  "url": "https://deepstatemap.live/#15/48.4219390/37.1682497"
  },
  "telegram": [
+  {
+   "time": "2026-12-30T21:02:00Z",
+   "title": "Moscou dit qu'il ripostera à toute violation",
+   "source": "Défense russe",
+   "url": "https://t.me/mod_russia/70414"
+  },
+  {
+   "time": "2026-12-30T19:06:00Z",
+   "title": "Moscou dit avoir récupéré 350 prisonniers",
+   "source": "Défense russe",
+   "url": "https://t.me/mod_russia/70412"
+  },
+  {
+   "time": "2026-12-30T17:17:00Z",
+   "title": "Moscou dit avoir abattu 19 drones en journée",
+   "source": "Défense russe",
+   "url": "https://t.me/mod_russia/70408"
+  },
   {
    "time": "2026-12-30T17:08:00Z",
    "title": "Zelensky : blackout au nord, à l'est, centre",
@@ -19,78 +37,60 @@
    "url": "https://t.me/V_Zelenskiy_official/22449"
   },
   {
-   "time": "2026-12-30T14:43:00Z",
-   "title": "Échange : 350 prisonniers rendus à Kyiv",
+   "time": "2026-12-30",
+   "title": "La Lituanie veut acheter 10 drones Magura",
    "source": "DeepState",
-   "url": "https://t.me/DeepStateUA/24346"
-  },
-  {
-   "time": "2026-12-30T14:03:00Z",
-   "title": "Moscou dit avoir frappé 2 centrales hydro",
-   "source": "Défense russe",
-   "url": "https://t.me/mod_russia/70403"
+   "url": "https://t.me/DeepStateUA/24345"
   },
   {
    "time": "2026-12-30T13:46:00Z",
    "title": "Kyiv : explosion et feu dans des bureaux",
    "source": "Klitschko",
    "url": "https://t.me/vitaliy_klitschko/8595"
-  },
-  {
-   "time": "2026-12-30T09:55:00Z",
-   "title": "Kyiv dit avoir abattu 40 missiles sur 55",
-   "source": "Armée air UA",
-   "url": "https://t.me/kpszsu/108997"
-  },
-  {
-   "time": "2026-12-30T08:54:00Z",
-   "title": "Moscou dit tenir Revolioutsiïne (Kharkiv)",
-   "source": "Défense russe",
-   "url": "https://t.me/mod_russia/70396"
   }
  ],
  "items": [
   {
-   "time": "2026-12-30T16:50:04Z",
+   "time": "2026-12-31",
+   "title": "Trêve en vigueur, sans violation signalée",
+   "source": "Reuters",
+   "url": "https://kathmandupost.com/world/2026/12/31/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows"
+  },
+  {
+   "time": "2026-12-31",
+   "title": "Kyiv : courant stabilisé, coupures planifiées",
+   "source": "ARN News",
+   "url": "https://www.arnnewscentre.ae/news/international/48-hour-new-year-ceasefire-between-russia-ukraine-takes-effect/"
+  },
+  {
+   "time": "2026-12-30T20:26:00Z",
+   "title": "Kremlin : pourparlers possibles en janvier",
+   "source": "Yahoo",
+   "url": "https://www.yahoo.com/news/world/articles/ukraine-peace-talks-possible-january-202615883.html"
+  },
+  {
+   "time": "2026-12-30",
+   "title": "Koursk : 18 morts, dit le gouverneur russe",
+   "source": "ARN News",
+   "url": "https://www.arnnewscentre.ae/news/international/48-hour-new-year-ceasefire-between-russia-ukraine-takes-effect/"
+  },
+  {
+   "time": "2026-12-30",
+   "title": "Kryvyï Rih : 223 mineurs bloqués, remontés",
+   "source": "Reuters",
+   "url": "https://kathmandupost.com/world/2026/12/31/new-year-truce-goes-into-effect-after-kyiv-moscow-swap-pows"
+  },
+  {
+   "time": "2026-12-30",
+   "title": "Kyiv dit reprendre 7 km² au nord de Kharkiv",
+   "source": "ISW",
+   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-30-2026/"
+  },
+  {
+   "time": "2026-12-30",
    "title": "FT : Moscou ne veut ni UE ni Otan à la table",
    "source": "UNN",
    "url": "https://unn.ua/en/news/why-europe-is-still-not-at-the-table-in-peace-talks-on-ukraine-ft-names-the-reasons"
-  },
-  {
-   "time": "2026-12-30",
-   "title": "Au moins 8 civils tués, selon Kyiv",
-   "source": "CNN",
-   "url": "https://kvia.com/news/us-world/cnn-world/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/"
-  },
-  {
-   "time": "2026-12-30",
-   "title": "Lgov (Koursk) : 15 morts, disent les Russes",
-   "source": "MoscowTimes",
-   "url": "https://ukrainetoday.org/at-least-15-killed-in-ukrainian-strike-on-kursk-region/"
-  },
-  {
-   "time": "2026-12-30",
-   "title": "Trump dit que Poutine voudrait la paix",
-   "source": "CNN",
-   "url": "https://kvia.com/news/us-world/cnn-world/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/"
-  },
-  {
-   "time": "2026-12-30",
-   "title": "L'énergie visée à la veille de la trêve",
-   "source": "ABC News",
-   "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466"
-  },
-  {
-   "time": "2026-12-30",
-   "title": "Kryvyï Rih : 200 mineurs bloqués, évacués",
-   "source": "Dem. Now",
-   "url": "https://www.democracynow.org/2026/12/30/headlines/civilians_die_as_russia_and_ukraine_trade_attacks_ahead_of_new_years_truce"
-  },
-  {
-   "time": "2026-12-29",
-   "title": "Lavrov lie la paix aux exigences de 2021",
-   "source": "ISW",
-   "url": "https://my.ua/en/news/cluster/2026-12-30-isw-russian-offensive-campaign-assessment-december-29-2026"
   }
  ]
 }
