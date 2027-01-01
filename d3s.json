@@ -1,9 +1,9 @@
 {
- "at": "2027-01-01T05:19:16Z",
+ "at": "2027-01-01T11:19:20Z",
  "items": [
   {
    "sector": "HÔPITAL",
-   "title": "LFSS 2027 : la loi est publiée au Journal officiel",
+   "title": "LFSS 2027 publiée : enveloppe hôpital en hausse de 3 %",
    "source": "Monde Droit",
    "day": "2026-12-31",
    "url": "https://www.lemondedudroit.fr/social/276-protection-sociale-cotisations/106037-lfss-pour-2027-publication-au-journal-officiel.html"
@@ -65,6 +65,6 @@
    "url": "https://www.socialmag.news/26/12/2026/hopital-public-concours-2027-attaches-administration-directeurs-soins/"
   }
  ],
- "word": "APA",
- "meaning": "Allocation personnalisée d'autonomie : aide aux 60 ans et plus en perte d'autonomie"
+ "word": "LFSS",
+ "meaning": "Loi de financement de la Sécurité sociale : fixe chaque année recettes et dépenses"
 }
