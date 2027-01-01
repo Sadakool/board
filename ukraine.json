@@ -1,27 +1,27 @@
 {
- "at": "2027-01-01T05:34:34Z",
- "edge": "Plutôt Kyiv (ISW)",
- "why": "Initiative reprise par endroits, avancée russe quasi figée (ISW)",
- "moscow": "Rendre la vie des civils intenable ; prendre tout Donetsk (ISW)",
- "kyiv": "Bloquer l'offensive sur Donetsk, reprendre du terrain (ISW)",
- "forces": "Pertes russes 2026 : plus de 500 000 (ISW). 31/12 : 3 142 drones russes, dit Kyiv",
- "brief": "Trêve de 48 h globalement tenue ; 3 morts depuis le début, dit Kyiv",
+ "at": "2027-01-01T08:34:41Z",
+ "edge": "Kyiv, localement",
+ "why": "ISW (30/12) : gains au nord de Kharkiv et vers Sloviansk",
+ "moscow": "ISW : faire croire sa victoire inévitable pour imposer ses exigences",
+ "kyiv": "ISW : frapper les Su-34 pour limiter les bombes planantes",
+ "forces": "Selon Kyiv : 759 soldats russes perdus en 1 jour, 4 681 frappes de drones en trêve",
+ "brief": "Trêve de 48 h jusqu'à ce soir ; chaque camp accuse l'autre.",
  "front": {
   "time": "2026-12-31T15:47:00Z",
-  "title": "Kyiv reprend Vodiané, Anyskyné",
+  "title": "Kyiv avance vers Vilkhouvatka",
   "url": "https://deepstatemap.live/#13/50.1853624/37.5152206"
  },
  "telegram": [
   {
    "time": "2027-01-01T00:03:00Z",
-   "title": "Klitschko dit livrer 14 500 drones au front",
+   "title": "14 500 drones livrés au front, dit le maire",
    "source": "Klitschko",
    "url": "https://t.me/vitaliy_klitschko/8596"
   },
   {
    "time": "2026-12-31T19:33:00Z",
-   "title": "Moscou dit : nos troupes respectent la trêve",
-   "source": "Armée russe",
+   "title": "Moscou dit respecter la trêve, sans avancer",
+   "source": "Défense russe",
    "url": "https://t.me/mod_russia/70466"
   },
   {
@@ -32,71 +32,71 @@
   },
   {
    "time": "2026-12-31T16:35:00Z",
-   "title": "Zelensky : 23e paquet de sanctions en cours",
+   "title": "23e paquet de sanctions en préparation",
    "source": "Zelensky",
    "url": "https://t.me/V_Zelenskiy_official/22507"
   },
   {
    "time": "2026-12-31T14:58:00Z",
-   "title": "Zelensky-Suède : des Gripen pour Kyiv",
+   "title": "Des Gripen suédois attendus, dit Zelensky",
    "source": "Zelensky",
    "url": "https://t.me/V_Zelenskiy_official/22505"
   },
   {
    "time": "2026-12-31T12:04:00Z",
-   "title": "Kyiv dit : 102 000 cibles abattues en 2026",
-   "source": "Air ukrainien",
+   "title": "Kyiv dit avoir abattu 102 000 cibles en 2026",
+   "source": "Armée air UA",
    "url": "https://t.me/kpszsu/109108"
   }
  ],
  "items": [
   {
-   "time": "2027-01-01",
-   "title": "Trêve : 3 morts et 11 blessés, selon Kyiv",
-   "source": "AFP",
-   "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/01/russia-ukraine-new-year-truce-appears-to-hold"
+   "time": "2027-01-01T07:59:00Z",
+   "title": "Kyiv compte 5 726 violations russes",
+   "source": "Interfax-UA",
+   "url": "https://en.interfax.com.ua/news/general/1260735.html"
   },
   {
    "time": "2027-01-01",
-   "title": "3 940 violations, dit Kyiv ; 420, dit Moscou",
-   "source": "Japan Times",
-   "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/"
+   "title": "Trêve : 6 civils tués, 15 blessés, selon Kyiv",
+   "source": "Reuters",
+   "url": "https://wkzo.com/2027/01/01/russia-kills-six-in-violation-of-ceasefire-ukraine-says/"
   },
   {
    "time": "2027-01-01",
-   "title": "Armée US : aucune frappe de longue portée",
+   "title": "Moscou accuse Kyiv de 420 violations",
    "source": "RNZ",
    "url": "https://www.rnz.co.nz/news/world/3397486/russia-ukraine-mark-new-year-after-trading-accusations-of-breaking-truce"
   },
   {
    "time": "2027-01-01",
    "title": "Koursk : 23 morts mercredi, dit le gouverneur",
-   "source": "Ghanamma",
-   "url": "https://www.ghanamma.com/2027/01/01/russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire-6/"
+   "source": "RNZ",
+   "url": "https://www.rnz.co.nz/news/world/3397486/russia-ukraine-mark-new-year-after-trading-accusations-of-breaking-truce"
   },
   {
-   "time": "2026-12-31",
-   "title": "350 captifs rendus par camp, 1 400 en 2 jours",
-   "source": "France 24",
-   "url": "https://france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+   "time": "2026-12-31T22:28:00Z",
+   "title": "La trêve tient en grande partie, selon CNN",
+   "source": "CNN",
+   "url": "https://www.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
   },
   {
-   "time": "2026-12-31",
-   "title": "Drone à Kharkiv : un enfant tué, dit le maire",
-   "source": "France 24",
-   "url": "https://france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
-  },
-  {
-   "time": "2026-12-31",
-   "title": "Poutine affirme que la Russie l'emportera",
+   "time": "2026-12-31T18:07:00Z",
+   "title": "Vœux : Poutine promet que Moscou l'emportera",
    "source": "LBC",
    "url": "https://www.lbc.co.uk/article/putin-issues-chilling-new-year-message-5Hjdq9f_2/"
   },
   {
-   "time": "2026-12-30",
-   "title": "ISW : Poutine exagère ses gains devant Trump",
-   "source": "NV",
-   "url": "https://english.nv.ua/nation/putin-pushes-false-ukraine-victory-claim-on-trump-isw-says-50672249.html"
+   "time": "2026-12-31",
+   "title": "700 prisonniers échangés, 350 par camp",
+   "source": "AP",
+   "url": "https://thehill.com/policy/international/russia-ukraine-new-year-ceasefire-prisoner-swap-2026/"
+  },
+  {
+   "time": "2026-12-31",
+   "title": "Moscou évoque des pourparlers en janvier",
+   "source": "NewsTribune",
+   "url": "https://www.newstribune.com/news/2026/dec/31/russia-touts-new-peace-talks-with-ukraine-after/"
   }
  ]
 }
