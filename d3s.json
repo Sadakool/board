@@ -1,6 +1,13 @@
 {
- "at": "2027-01-01T11:19:20Z",
+ "at": "2027-01-01T18:19:17Z",
  "items": [
+  {
+   "sector": "GRAND ÂGE",
+   "title": "Ehpad : hausse des tarifs libres plafonnée à 2,26 %",
+   "source": "FHF",
+   "day": "2026-12-30",
+   "url": "https://www.fhf.fr/expertises/autonomie/financement-investissement-numerique/arrete-du-23-decembre-2026-relatif-au-prix-des-prestations-dhebergement-des-ehpad-non-habilites"
+  },
   {
    "sector": "HÔPITAL",
    "title": "LFSS 2027 publiée : enveloppe hôpital en hausse de 3 %",
@@ -10,24 +17,10 @@
   },
   {
    "sector": "GRAND ÂGE",
-   "title": "Ehpad : hausse des tarifs libres plafonnée à 2,26 %",
-   "source": "Éco Matin",
-   "day": "2026-12-29",
-   "url": "https://www.economiematin.fr/ehpad-aide-domicile-plafonds-tarifs-2027"
-  },
-  {
-   "sector": "HÔPITAL",
-   "title": "Hôpital : 500 M€ transférés aux complémentaires",
-   "source": "News Assur.",
-   "day": "2026-12-30",
-   "url": "https://www.newsassurancespro.com/lfss-2027-les-transferts-hospitaliers-prevus-des-le-1er-fevrier/01691691413"
-  },
-  {
-   "sector": "MÉTIER",
-   "title": "Salaire des directeurs d'Ehpad : question au Sénat",
-   "source": "PolitiqueMat.",
-   "day": "2026-12-27",
-   "url": "https://www.politiquematin.fr/ehpad-financement-direction-senat-santoni-11378"
+   "title": "Ehpad, fusion testée : forfait résident à 6,27 €/jour",
+   "source": "FHF",
+   "day": "2026-12-28",
+   "url": "https://www.fhf.fr/expertises/autonomie/financement-investissement-numerique/evolution-de-la-participation-forfaitaire-des-residents-dans-les-ehpad-et-les-usld-concernes-par"
   },
   {
    "sector": "ENFANCE",
@@ -38,24 +31,17 @@
   },
   {
    "sector": "HANDICAP",
-   "title": "Emploi handicap : une déduction supprimée d'ici 2032",
+   "title": "Emploi handicap : la déduction Ecap prend fin en 2032",
    "source": "PolitiqueMat.",
    "day": "2026-12-29",
    "url": "https://politiquematin.fr/handicap-emploi-contribution-ecap-deduction-2032-decret-1268"
   },
   {
-   "sector": "GRAND ÂGE",
-   "title": "Ehpad : un forfait remplacera l'APA en 2028",
-   "source": "Autr. Senior",
-   "day": "2026-12-26",
-   "url": "https://www.autrementsenior.fr/actualites/fin-apa-ehpad-2028-apa-domicile"
-  },
-  {
-   "sector": "HÔPITAL",
-   "title": "« Taxe lapin » : les Sages censurent la pénalité",
-   "source": "Cons. constit",
-   "day": "2026-12-30",
-   "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-918-dc-du-30-decembre-2026-communique-de-presse"
+   "sector": "MÉTIER",
+   "title": "Agents publics : un guide sur les absences spéciales",
+   "source": "FHF",
+   "day": "2026-12-28",
+   "url": "https://www.fhf.fr/expertises/ressources-humaines/dispositions-communes-personnel-medical-personnel-non-medical/dagfp-publication-dun-guide-relatif-au-regime-des-autorisations-speciales-dabsence-dans-la-fonction"
   },
   {
    "sector": "MÉTIER",
@@ -65,6 +51,6 @@
    "url": "https://www.socialmag.news/26/12/2026/hopital-public-concours-2027-attaches-administration-directeurs-soins/"
   }
  ],
- "word": "LFSS",
- "meaning": "Loi de financement de la Sécurité sociale : fixe chaque année recettes et dépenses"
+ "word": "SERAFIN-PH",
+ "meaning": "Réforme liant le financement des ESMS handicap aux besoins et parcours des personnes"
 }
