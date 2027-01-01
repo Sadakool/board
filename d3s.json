@@ -1,12 +1,12 @@
 {
- "at": "2026-12-31T18:19:21Z",
+ "at": "2027-01-01T05:19:16Z",
  "items": [
   {
    "sector": "HÔPITAL",
-   "title": "LFSS 2027 : les Sages valident l'essentiel de la loi",
-   "source": "Cons. constit",
-   "day": "2026-12-30",
-   "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-918-dc-du-30-decembre-2026-communique-de-presse"
+   "title": "LFSS 2027 : la loi est publiée au Journal officiel",
+   "source": "Monde Droit",
+   "day": "2026-12-31",
+   "url": "https://www.lemondedudroit.fr/social/276-protection-sociale-cotisations/106037-lfss-pour-2027-publication-au-journal-officiel.html"
   },
   {
    "sector": "GRAND ÂGE",
@@ -17,10 +17,10 @@
   },
   {
    "sector": "HÔPITAL",
-   "title": "Mutuelle des hospitaliers : part de 50 % dès 2028",
-   "source": "Kohen Avocats",
-   "day": "2026-12-31",
-   "url": "https://kohenavocats.com/mutuelle-fonction-publique-hospitaliere-non-remboursee-hopital-2027-reclamer-participation-contester-refus/"
+   "title": "Hôpital : 500 M€ transférés aux complémentaires",
+   "source": "News Assur.",
+   "day": "2026-12-30",
+   "url": "https://www.newsassurancespro.com/lfss-2027-les-transferts-hospitaliers-prevus-des-le-1er-fevrier/01691691413"
   },
   {
    "sector": "MÉTIER",
@@ -30,18 +30,18 @@
    "url": "https://www.politiquematin.fr/ehpad-financement-direction-senat-santoni-11378"
   },
   {
-   "sector": "HANDICAP",
-   "title": "Serafin-PH : le secteur réclame un report à 2028",
-   "source": "Floteuil",
-   "day": "2026-12-24",
-   "url": "https://floteuil.com/2026/12/24/reforme-serafin-ph-pourquoi-le-secteur-medico-social-reclame-son-report-a-2028/"
-  },
-  {
    "sector": "ENFANCE",
    "title": "Protection des enfants : les Sages saisis sur le 119",
    "source": "Enf. Jeunesse",
    "day": "2026-12-31",
    "url": "https://www.enfancejeunesseinfos.fr/enfance-en-danger-lavenir-du-119-entre-les-mains-du-conseil-constitutionnel/"
+  },
+  {
+   "sector": "HANDICAP",
+   "title": "Emploi handicap : une déduction supprimée d'ici 2032",
+   "source": "PolitiqueMat.",
+   "day": "2026-12-29",
+   "url": "https://politiquematin.fr/handicap-emploi-contribution-ecap-deduction-2032-decret-1268"
   },
   {
    "sector": "GRAND ÂGE",
@@ -52,12 +52,19 @@
   },
   {
    "sector": "HÔPITAL",
-   "title": "Hôpital : 500 M€ transférés aux complémentaires",
-   "source": "News Assur.",
+   "title": "« Taxe lapin » : les Sages censurent la pénalité",
+   "source": "Cons. constit",
    "day": "2026-12-30",
-   "url": "https://www.newsassurancespro.com/lfss-2027-les-transferts-hospitaliers-prevus-des-le-1er-fevrier/01691691413"
+   "url": "https://www.conseil-constitutionnel.fr/actualites/communique/decision-n-2026-918-dc-du-30-decembre-2026-communique-de-presse"
+  },
+  {
+   "sector": "MÉTIER",
+   "title": "Concours 2027 : 100 places d'AAH, 85 de dir. des soins",
+   "source": "Social Mag",
+   "day": "2026-12-26",
+   "url": "https://www.socialmag.news/26/12/2026/hopital-public-concours-2027-attaches-administration-directeurs-soins/"
   }
  ],
- "word": "LFSS",
- "meaning": "Loi de financement de la Sécurité sociale : fixe chaque année ses recettes et dépenses"
+ "word": "APA",
+ "meaning": "Allocation personnalisée d'autonomie : aide aux 60 ans et plus en perte d'autonomie"
 }

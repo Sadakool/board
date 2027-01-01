@@ -1,17 +1,29 @@
 {
- "at": "2026-12-31T18:34:37Z",
+ "at": "2027-01-01T05:34:34Z",
  "edge": "Plutôt Kyiv (ISW)",
- "why": "Gains russes marginaux en 2026, revers majeurs, selon l'ISW",
- "moscow": "Faire capituler Kyiv en frappant les civils ; prendre Donetsk (ISW)",
- "kyiv": "Libérer la région de Kharkiv, couper la logistique vers la Crimée",
- "forces": "Pertes russes 2026 : près de 500 000 (ISW). 31/12 : 554 attaques de drones, dit Kyiv",
- "brief": "Trêve fragile jusqu'au 1er janvier ; un enfant tué à Kharkiv",
+ "why": "Initiative reprise par endroits, avancée russe quasi figée (ISW)",
+ "moscow": "Rendre la vie des civils intenable ; prendre tout Donetsk (ISW)",
+ "kyiv": "Bloquer l'offensive sur Donetsk, reprendre du terrain (ISW)",
+ "forces": "Pertes russes 2026 : plus de 500 000 (ISW). 31/12 : 3 142 drones russes, dit Kyiv",
+ "brief": "Trêve de 48 h globalement tenue ; 3 morts depuis le début, dit Kyiv",
  "front": {
   "time": "2026-12-31T15:47:00Z",
   "title": "Kyiv reprend Vodiané, Anyskyné",
   "url": "https://deepstatemap.live/#13/50.1853624/37.5152206"
  },
  "telegram": [
+  {
+   "time": "2027-01-01T00:03:00Z",
+   "title": "Klitschko dit livrer 14 500 drones au front",
+   "source": "Klitschko",
+   "url": "https://t.me/vitaliy_klitschko/8596"
+  },
+  {
+   "time": "2026-12-31T19:33:00Z",
+   "title": "Moscou dit : nos troupes respectent la trêve",
+   "source": "Armée russe",
+   "url": "https://t.me/mod_russia/70466"
+  },
   {
    "time": "2026-12-31T17:16:00Z",
    "title": "Groupe russe encerclé près d'Oustynivka",
@@ -35,56 +47,56 @@
    "title": "Kyiv dit : 102 000 cibles abattues en 2026",
    "source": "Air ukrainien",
    "url": "https://t.me/kpszsu/109108"
-  },
-  {
-   "time": "2026-12-31T11:21:00Z",
-   "title": "Kyiv dit : 350 captifs rentrés ce 31",
-   "source": "Air ukrainien",
-   "url": "https://t.me/kpszsu/109107"
-  },
-  {
-   "time": "2026-12-31T09:40:00Z",
-   "title": "Moscou dit : 420 violations de la trêve",
-   "source": "Armée russe",
-   "url": "https://t.me/mod_russia/70441"
   }
  ],
  "items": [
   {
+   "time": "2027-01-01",
+   "title": "Trêve : 3 morts et 11 blessés, selon Kyiv",
+   "source": "AFP",
+   "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/01/russia-ukraine-new-year-truce-appears-to-hold"
+  },
+  {
+   "time": "2027-01-01",
+   "title": "3 940 violations, dit Kyiv ; 420, dit Moscou",
+   "source": "Japan Times",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/"
+  },
+  {
+   "time": "2027-01-01",
+   "title": "Armée US : aucune frappe de longue portée",
+   "source": "RNZ",
+   "url": "https://www.rnz.co.nz/news/world/3397486/russia-ukraine-mark-new-year-after-trading-accusations-of-breaking-truce"
+  },
+  {
+   "time": "2027-01-01",
+   "title": "Koursk : 23 morts mercredi, dit le gouverneur",
+   "source": "Ghanamma",
+   "url": "https://www.ghanamma.com/2027/01/01/russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire-6/"
+  },
+  {
+   "time": "2026-12-31",
+   "title": "350 captifs rendus par camp, 1 400 en 2 jours",
+   "source": "France 24",
+   "url": "https://france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire"
+  },
+  {
    "time": "2026-12-31",
    "title": "Drone à Kharkiv : un enfant tué, dit le maire",
-   "source": "Kyiv Post",
-   "url": "https://www.kyivpost.com/post/94297"
+   "source": "France 24",
+   "url": "https://france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
   },
   {
    "time": "2026-12-31",
-   "title": "Kyiv dit : 674 violations russes de la trêve",
-   "source": "Euromaidan",
-   "url": "https://euromaidanpress.com/2026/12/31/russian-drone-kills-child-in-kharkiv-on-first-full-day-of-new-year-truce-mayor-says-hours-before-the-pause-russian-shelling-left-a-newborn-in-critical-condition-in-kherson/"
-  },
-  {
-   "time": "2026-12-31",
-   "title": "Merz : aider Kyiv sert l'intérêt allemand",
-   "source": "Kyiv Post",
-   "url": "https://kyivpost.com/post/94267"
-  },
-  {
-   "time": "2026-12-31",
-   "title": "Drapaty : plus de terres reprises en 2026",
-   "source": "Kyiv Post",
-   "url": "https://kyivpost.com/post/94278"
+   "title": "Poutine affirme que la Russie l'emportera",
+   "source": "LBC",
+   "url": "https://www.lbc.co.uk/article/putin-issues-chilling-new-year-message-5Hjdq9f_2/"
   },
   {
    "time": "2026-12-30",
-   "title": "Pourparlers possibles en janvier, dit Moscou",
-   "source": "Bloomberg",
-   "url": "https://www.spokesman.com/stories/2026/dec/30/russia-touts-new-peace-talks-with-ukraine-after-tr/"
-  },
-  {
-   "time": "2026-12-30",
-   "title": "62 missiles et 350 drones russes avant trêve",
-   "source": "ISW",
-   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-30-2026/"
+   "title": "ISW : Poutine exagère ses gains devant Trump",
+   "source": "NV",
+   "url": "https://english.nv.ua/nation/putin-pushes-false-ukraine-victory-claim-on-trump-isw-says-50672249.html"
   }
  ]
 }
